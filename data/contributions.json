@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T11:02:18.531Z",
+  "generated_at": "2026-11-30T12:11:03.882Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1627,
+    "total_commits": 1628,
     "total_prs": 1840,
     "total_merged_prs": 1048,
     "total_reviews": 2528
@@ -14,11 +14,11 @@
         "name": "michalkucharczyk",
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 263,
+        "commits": 264,
         "prs": 206,
         "merged_prs": 149,
         "reviews": 255,
-        "score": 3548
+        "score": 3549
       },
       {
         "name": "pgherveou",
@@ -517,11 +517,11 @@
           "name": "michalkucharczyk",
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 263,
+          "commits": 264,
           "prs": 206,
           "merged_prs": 149,
           "reviews": 255,
-          "score": 3548
+          "score": 3549
         },
         {
           "name": "ank4n",
@@ -39409,6 +39409,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "c522683f5a7c6315ac24fb4615f8d114bb2f6eca",
+                    "message": "bump: trie-db to 0.33, hash-db to 0.17 and criterion to 0.8 (#13971)",
+                    "date": "2026-11-29T22:53:42Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/c522683f5a7c6315ac24fb4615f8d114bb2f6eca"
+                  },
                   {
                     "sha": "19649d3273780e99de878480bcc08e55a25e731d",
                     "message": "sp-state-machine: roll back transaction index operations together with storage (#13936)",

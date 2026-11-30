@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "c522683f5a7c6315ac24fb4615f8d114bb2f6eca",
+      "message": "bump: trie-db to 0.33, hash-db to 0.17 and criterion to 0.8 (#13971)",
+      "date": "2026-11-29T22:53:42Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/c522683f5a7c6315ac24fb4615f8d114bb2f6eca"
+    },
+    {
       "sha": "19649d3273780e99de878480bcc08e55a25e731d",
       "message": "sp-state-machine: roll back transaction index operations together with storage (#13936)",
       "date": "2026-11-27T11:22:55Z",
