@@ -51,6 +51,22 @@
   ],
   "prs": [
     {
+      "number": 14072,
+      "title": "Redeem and Voluntary Return",
+      "state": "OPEN",
+      "created_at": "2026-12-01T10:12:30Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "smiasojed",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14072",
+      "ready_for_review_at": null,
+      "reviews": [],
+      "comments": [],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 13839,
       "title": "Add native burn to system precompile",
       "state": "OPEN",

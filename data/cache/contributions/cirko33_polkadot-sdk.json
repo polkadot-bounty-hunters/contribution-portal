@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "503f3c4fb5e67a277c1e9e65725c77e9fe7e8889",
+      "message": "accumulate-and-forward: make send_native benchmark measure a successful forward (#13851)",
+      "date": "2026-12-01T14:51:54Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/503f3c4fb5e67a277c1e9e65725c77e9fe7e8889"
+    },
+    {
       "sha": "f322d0164b344a59cd8c9ea76323b4d83cd569f7",
       "message": "Registrar: Schedule Code Upgrade (#13112)",
       "date": "2026-11-13T19:33:29Z",
