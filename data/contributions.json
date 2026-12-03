@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T19:42:29.191Z",
+  "generated_at": "2026-12-03T00:57:03.236Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1630,
-    "total_prs": 1845,
+    "total_commits": 1632,
+    "total_prs": 1847,
     "total_merged_prs": 1048,
     "total_reviews": 2528
   },
@@ -14,11 +14,11 @@
         "name": "michalkucharczyk",
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 265,
+        "commits": 266,
         "prs": 206,
         "merged_prs": 149,
         "reviews": 255,
-        "score": 3550
+        "score": 3551
       },
       {
         "name": "pgherveou",
@@ -55,10 +55,10 @@
         "github": "franciscoaguirre",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 87,
-        "prs": 130,
+        "prs": 132,
         "merged_prs": 84,
         "reviews": 207,
-        "score": 2198
+        "score": 2208
       },
       {
         "name": "Szegoo",
@@ -144,11 +144,11 @@
         "name": "marian-radu",
         "github": "marian-radu",
         "cohort": "PBA 7 Bali 2025",
-        "commits": 35,
+        "commits": 36,
         "prs": 44,
         "merged_prs": 5,
         "reviews": 45,
-        "score": 440
+        "score": 441
       },
       {
         "name": "pandres95",
@@ -517,11 +517,11 @@
           "name": "michalkucharczyk",
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 265,
+          "commits": 266,
           "prs": 206,
           "merged_prs": 149,
           "reviews": 255,
-          "score": 3550
+          "score": 3551
         },
         {
           "name": "ank4n",
@@ -538,10 +538,10 @@
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 87,
-          "prs": 130,
+          "prs": 132,
           "merged_prs": 84,
           "reviews": 207,
-          "score": 2198
+          "score": 2208
         },
         {
           "name": "jsidorenko",
@@ -5109,11 +5109,11 @@
           "name": "marian-radu",
           "github": "marian-radu",
           "cohort": "PBA 7 Bali 2025",
-          "commits": 35,
+          "commits": 36,
           "prs": 44,
           "merged_prs": 5,
           "reviews": 45,
-          "score": 440
+          "score": 441
         },
         {
           "name": "cirko33",
@@ -5617,10 +5617,10 @@
       },
       {
         "reviewer": "bkchr",
-        "review_count": 720,
+        "review_count": 721,
         "approved_count": 415,
         "avg_time_to_review_hours": 45.54618209876544,
-        "approval_rate": 57.638888888888886
+        "approval_rate": 57.558945908460466
       },
       {
         "reviewer": "bkontur",
@@ -6337,6 +6337,22 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14097,
+                    "title": "Make XCM refund formula explicit and easier to read",
+                    "state": "OPEN",
+                    "created_at": "2026-12-02T19:44:41Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14097",
+                    "ready_for_review_at": "2026-12-02T19:44:41Z",
+                    "reviews": [],
+                    "comments": [],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 13910,
                     "title": "ClaimAsset now fails when the matcher errors",
@@ -16205,6 +16221,22 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 1401,
+                    "title": "Migration for old xcm types in storage to latest",
+                    "state": "OPEN",
+                    "created_at": "2026-12-02T19:43:05Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/polkadot-fellows/runtimes/pull/1401",
+                    "ready_for_review_at": "2026-12-02T19:43:05Z",
+                    "reviews": [],
+                    "comments": [],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 1244,
                     "title": "Remove permanent MigrateXcmToLatestVersion",
@@ -39409,6 +39441,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "65a43080b1088103be2b7451f2694f3d72594004",
+                    "message": "PoV size reclaim fix (#10215)",
+                    "date": "2026-12-02T07:44:05Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/65a43080b1088103be2b7451f2694f3d72594004"
+                  },
                   {
                     "sha": "5f89c5a7fe6f704220576adaad12ef63fbe54e04",
                     "message": "fatxpool: fix dropped watcher leaking entries (#14035)",
@@ -108387,7 +108425,13 @@
                     "author": "smiasojed",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14072",
                     "ready_for_review_at": null,
-                    "reviews": [],
+                    "reviews": [
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-02T12:52:44Z",
+                        "state": "COMMENTED"
+                      }
+                    ],
                     "comments": [],
                     "time_to_first_review_hours": null,
                     "time_to_merge_hours": null
@@ -177047,6 +177091,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "507bf2b4101f6b204c5740ebf401f40f5a45609b",
+                    "message": "pallet-revive: cold/hot pricing for calls, transfers, code loads and contract creation, and limits for transfer and send receivers (#12673)",
+                    "date": "2026-12-02T16:06:09Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/507bf2b4101f6b204c5740ebf401f40f5a45609b"
+                  },
                   {
                     "sha": "17dc1c600794025d227cd3e98408c39bb46691ad",
                     "message": "eth-rpc: add a CLI option to rate-limit the historical block sync (#13492)",

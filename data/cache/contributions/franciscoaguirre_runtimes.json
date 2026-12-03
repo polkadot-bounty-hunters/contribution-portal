@@ -105,6 +105,22 @@
   ],
   "prs": [
     {
+      "number": 1401,
+      "title": "Migration for old xcm types in storage to latest",
+      "state": "OPEN",
+      "created_at": "2026-12-02T19:43:05Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "franciscoaguirre",
+      "url": "https://github.com/polkadot-fellows/runtimes/pull/1401",
+      "ready_for_review_at": "2026-12-02T19:43:05Z",
+      "reviews": [],
+      "comments": [],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 1244,
       "title": "Remove permanent MigrateXcmToLatestVersion",
       "state": "OPEN",

@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "65a43080b1088103be2b7451f2694f3d72594004",
+      "message": "PoV size reclaim fix (#10215)",
+      "date": "2026-12-02T07:44:05Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/65a43080b1088103be2b7451f2694f3d72594004"
+    },
+    {
       "sha": "5f89c5a7fe6f704220576adaad12ef63fbe54e04",
       "message": "fatxpool: fix dropped watcher leaking entries (#14035)",
       "date": "2026-11-30T17:09:00Z",

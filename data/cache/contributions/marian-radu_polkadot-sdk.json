@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "507bf2b4101f6b204c5740ebf401f40f5a45609b",
+      "message": "pallet-revive: cold/hot pricing for calls, transfers, code loads and contract creation, and limits for transfer and send receivers (#12673)",
+      "date": "2026-12-02T16:06:09Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/507bf2b4101f6b204c5740ebf401f40f5a45609b"
+    },
+    {
       "sha": "17dc1c600794025d227cd3e98408c39bb46691ad",
       "message": "eth-rpc: add a CLI option to rate-limit the historical block sync (#13492)",
       "date": "2026-11-19T11:01:32Z",
