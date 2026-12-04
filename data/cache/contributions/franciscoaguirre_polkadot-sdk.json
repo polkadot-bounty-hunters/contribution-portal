@@ -418,7 +418,7 @@
   "prs": [
     {
       "number": 14097,
-      "title": "Make XCM refund formula explicit and easier to read",
+      "title": "Fix XCM refund formula, make it explicit and easier to read",
       "state": "OPEN",
       "created_at": "2026-12-02T19:44:41Z",
       "closed_at": null,
@@ -427,9 +427,20 @@
       "author": "franciscoaguirre",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14097",
       "ready_for_review_at": "2026-12-02T19:44:41Z",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "acatangiu",
+          "submitted_at": "2026-12-03T09:29:54Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "acatangiu",
+          "submitted_at": "2026-12-03T09:42:41Z",
+          "state": "CHANGES_REQUESTED"
+        }
+      ],
       "comments": [],
-      "time_to_first_review_hours": null,
+      "time_to_first_review_hours": 13.75361111111111,
       "time_to_merge_hours": null
     },
     {

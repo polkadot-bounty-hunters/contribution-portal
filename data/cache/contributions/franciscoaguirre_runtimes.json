@@ -116,7 +116,16 @@
       "url": "https://github.com/polkadot-fellows/runtimes/pull/1401",
       "ready_for_review_at": "2026-12-02T19:43:05Z",
       "reviews": [],
-      "comments": [],
+      "comments": [
+        {
+          "commenter": "acatangiu",
+          "commented_at": "2026-12-03T12:30:50Z"
+        },
+        {
+          "commenter": "franciscoaguirre",
+          "commented_at": "2026-12-03T14:05:19Z"
+        }
+      ],
       "time_to_first_review_hours": null,
       "time_to_merge_hours": null
     },

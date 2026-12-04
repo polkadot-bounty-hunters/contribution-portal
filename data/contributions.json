@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T00:57:03.236Z",
+  "generated_at": "2026-12-04T04:04:33.111Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1632,
-    "total_prs": 1847,
+    "total_commits": 1633,
+    "total_prs": 1850,
     "total_merged_prs": 1048,
-    "total_reviews": 2528
+    "total_reviews": 2529
   },
   "leaderboard": {
     "overall": [
@@ -15,10 +15,10 @@
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 266,
-        "prs": 206,
+        "prs": 208,
         "merged_prs": 149,
         "reviews": 255,
-        "score": 3551
+        "score": 3561
       },
       {
         "name": "pgherveou",
@@ -164,11 +164,11 @@
         "name": "dhirajs0",
         "github": "dhirajs0",
         "cohort": "PBA 6 Lucerne 2025",
-        "commits": 18,
+        "commits": 19,
         "prs": 47,
         "merged_prs": 3,
         "reviews": 34,
-        "score": 385
+        "score": 386
       },
       {
         "name": "rosarp",
@@ -181,6 +181,16 @@
         "score": 346
       },
       {
+        "name": "cirko33",
+        "github": "cirko33",
+        "cohort": "PBA 7 Bali 2025",
+        "commits": 16,
+        "prs": 41,
+        "merged_prs": 2,
+        "reviews": 27,
+        "score": 322
+      },
+      {
         "name": "muraca",
         "github": "muraca",
         "cohort": "PBA 2 BA 2023",
@@ -189,16 +199,6 @@
         "merged_prs": 13,
         "reviews": 18,
         "score": 319
-      },
-      {
-        "name": "cirko33",
-        "github": "cirko33",
-        "cohort": "PBA 7 Bali 2025",
-        "commits": 16,
-        "prs": 40,
-        "merged_prs": 2,
-        "reviews": 27,
-        "score": 317
       },
       {
         "name": "BradleyOlson64",
@@ -211,6 +211,16 @@
         "score": 306
       },
       {
+        "name": "smiasojed",
+        "github": "smiasojed",
+        "cohort": "PBA 2 BA 2023",
+        "commits": 8,
+        "prs": 12,
+        "merged_prs": 6,
+        "reviews": 56,
+        "score": 296
+      },
+      {
         "name": "tonyalaribe",
         "github": "tonyalaribe",
         "cohort": "PBA 1 Cambridge 2022",
@@ -219,16 +229,6 @@
         "merged_prs": 9,
         "reviews": 33,
         "score": 294
-      },
-      {
-        "name": "smiasojed",
-        "github": "smiasojed",
-        "cohort": "PBA 2 BA 2023",
-        "commits": 8,
-        "prs": 12,
-        "merged_prs": 6,
-        "reviews": 55,
-        "score": 293
       },
       {
         "name": "Overkillus",
@@ -518,10 +518,10 @@
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 266,
-          "prs": 206,
+          "prs": 208,
           "merged_prs": 149,
           "reviews": 255,
-          "score": 3551
+          "score": 3561
         },
         {
           "name": "ank4n",
@@ -982,8 +982,8 @@
           "commits": 8,
           "prs": 12,
           "merged_prs": 6,
-          "reviews": 55,
-          "score": 293
+          "reviews": 56,
+          "score": 296
         },
         {
           "name": "Overkillus",
@@ -4337,11 +4337,11 @@
           "name": "dhirajs0",
           "github": "dhirajs0",
           "cohort": "PBA 6 Lucerne 2025",
-          "commits": 18,
+          "commits": 19,
           "prs": 47,
           "merged_prs": 3,
           "reviews": 34,
-          "score": 385
+          "score": 386
         },
         {
           "name": "P1sar",
@@ -5120,10 +5120,10 @@
           "github": "cirko33",
           "cohort": "PBA 7 Bali 2025",
           "commits": 16,
-          "prs": 40,
+          "prs": 41,
           "merged_prs": 2,
           "reviews": 27,
-          "score": 317
+          "score": 322
         },
         {
           "name": "agustinustheo",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 73.37348530047555,
+    "average_review_time_hours": 73.32712458959735,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5638,10 +5638,10 @@
       },
       {
         "reviewer": "acatangiu",
-        "review_count": 303,
+        "review_count": 305,
         "approved_count": 167,
-        "avg_time_to_review_hours": 81.17610544217688,
-        "approval_rate": 55.115511551155116
+        "avg_time_to_review_hours": 79.82765555555555,
+        "approval_rate": 54.75409836065573
       },
       {
         "reviewer": "muharem",
@@ -5745,8 +5745,8 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 81.87108031970652,
-        "pr_count": 848,
+        "avg_review_time_hours": 81.79084772935481,
+        "pr_count": 849,
         "merged_count": 672
       },
       {
@@ -6339,7 +6339,7 @@
                 "prs": [
                   {
                     "number": 14097,
-                    "title": "Make XCM refund formula explicit and easier to read",
+                    "title": "Fix XCM refund formula, make it explicit and easier to read",
                     "state": "OPEN",
                     "created_at": "2026-12-02T19:44:41Z",
                     "closed_at": null,
@@ -6348,9 +6348,20 @@
                     "author": "franciscoaguirre",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14097",
                     "ready_for_review_at": "2026-12-02T19:44:41Z",
-                    "reviews": [],
+                    "reviews": [
+                      {
+                        "reviewer": "acatangiu",
+                        "submitted_at": "2026-12-03T09:29:54Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "acatangiu",
+                        "submitted_at": "2026-12-03T09:42:41Z",
+                        "state": "CHANGES_REQUESTED"
+                      }
+                    ],
                     "comments": [],
-                    "time_to_first_review_hours": null,
+                    "time_to_first_review_hours": 13.75361111111111,
                     "time_to_merge_hours": null
                   },
                   {
@@ -16233,7 +16244,16 @@
                     "url": "https://github.com/polkadot-fellows/runtimes/pull/1401",
                     "ready_for_review_at": "2026-12-02T19:43:05Z",
                     "reviews": [],
-                    "comments": [],
+                    "comments": [
+                      {
+                        "commenter": "acatangiu",
+                        "commented_at": "2026-12-03T12:30:50Z"
+                      },
+                      {
+                        "commenter": "franciscoaguirre",
+                        "commented_at": "2026-12-03T14:05:19Z"
+                      }
+                    ],
                     "time_to_first_review_hours": null,
                     "time_to_merge_hours": null
                   },
@@ -40511,6 +40531,43 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14107,
+                    "title": "consensus-common: take parachain head streams as arguments",
+                    "state": "OPEN",
+                    "created_at": "2026-12-03T17:22:19Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "michalkucharczyk",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14107",
+                    "ready_for_review_at": "2026-12-03T17:22:19Z",
+                    "reviews": [],
+                    "comments": [],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14106,
+                    "title": "Align JAM collator with parachain-service-poc (649bd4d)",
+                    "state": "OPEN",
+                    "created_at": "2026-12-03T16:07:40Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "michalkucharczyk",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14106",
+                    "ready_for_review_at": "2026-12-03T16:07:40Z",
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-03T16:16:57Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 14036,
                     "title": "fatxpool: clear bans on reorg",
@@ -109840,6 +109897,12 @@
                 "issues": [],
                 "reviews": [
                   {
+                    "pr_number": 14103,
+                    "pr_title": "pallet-revive: explicitly reject any tx from the zero address",
+                    "reviewed_at": "2026-12-03T15:27:17Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14103"
+                  },
+                  {
                     "pr_number": 13682,
                     "pr_title": "[stable2609 Backport #13678] [pallet-revive] PVM performance: early return on mem read",
                     "reviewed_at": "2026-11-03T10:04:47Z",
@@ -169974,6 +170037,12 @@
               "contributions": {
                 "commits": [
                   {
+                    "sha": "69d30007261255a0f7e608f7a37eb422906c5be0",
+                    "message": "CI: run the cmd bot only for /cmd comments on pull requests (#1394)",
+                    "date": "2026-12-03T11:56:35Z",
+                    "url": "https://github.com/polkadot-fellows/runtimes/commit/69d30007261255a0f7e608f7a37eb422906c5be0"
+                  },
+                  {
                     "sha": "1eb4d2e30e016cb965a2dabab6b0e2e8efb39fd4",
                     "message": "Integrate SDK stable2606-1 (#1223)",
                     "date": "2026-08-22T13:47:06Z",
@@ -176010,7 +176079,24 @@
               "category": "polkadot",
               "contributions": {
                 "commits": [],
-                "prs": [],
+                "prs": [
+                  {
+                    "number": 1404,
+                    "title": "[AHMv2] Registrar stage of the migration",
+                    "state": "OPEN",
+                    "created_at": "2026-12-03T14:19:26Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "cirko33",
+                    "url": "https://github.com/polkadot-fellows/runtimes/pull/1404",
+                    "ready_for_review_at": null,
+                    "reviews": [],
+                    "comments": [],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  }
+                ],
                 "issues": [],
                 "reviews": [
                   {

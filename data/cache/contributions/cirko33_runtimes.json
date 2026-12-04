@@ -1,6 +1,23 @@
 {
   "commits": [],
-  "prs": [],
+  "prs": [
+    {
+      "number": 1404,
+      "title": "[AHMv2] Registrar stage of the migration",
+      "state": "OPEN",
+      "created_at": "2026-12-03T14:19:26Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "cirko33",
+      "url": "https://github.com/polkadot-fellows/runtimes/pull/1404",
+      "ready_for_review_at": null,
+      "reviews": [],
+      "comments": [],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    }
+  ],
   "issues": [],
   "reviews": [
     {

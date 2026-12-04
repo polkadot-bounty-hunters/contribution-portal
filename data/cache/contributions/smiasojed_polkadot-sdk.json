@@ -1476,6 +1476,12 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 14103,
+      "pr_title": "pallet-revive: explicitly reject any tx from the zero address",
+      "reviewed_at": "2026-12-03T15:27:17Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14103"
+    },
+    {
       "pr_number": 13682,
       "pr_title": "[stable2609 Backport #13678] [pallet-revive] PVM performance: early return on mem read",
       "reviewed_at": "2026-11-03T10:04:47Z",
