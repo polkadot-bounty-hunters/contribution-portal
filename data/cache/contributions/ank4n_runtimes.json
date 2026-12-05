@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "c890628c60ba25c4135063ed09d9eedf63156e86",
+      "message": "[AHMv2] Proxy stage (#1340)",
+      "date": "2026-12-04T19:50:54Z",
+      "url": "https://github.com/polkadot-fellows/runtimes/commit/c890628c60ba25c4135063ed09d9eedf63156e86"
+    },
+    {
       "sha": "d8f912fa4df0cb91f425d82b73e9f97d9d0c42f0",
       "message": "[AHMv2] Inbound messages drain during the warm-up, follow-ups from #1321 and #1324 (#1337)",
       "date": "2026-11-12T09:07:57Z",

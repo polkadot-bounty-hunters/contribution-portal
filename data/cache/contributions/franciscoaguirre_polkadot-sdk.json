@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "ab21010751c85b283cc0940aea354af4f8f3d29f",
+      "message": "Fix XCM refund formula, make it explicit and easier to read (#14097)",
+      "date": "2026-12-04T19:57:03Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/ab21010751c85b283cc0940aea354af4f8f3d29f"
+    },
+    {
       "sha": "6ddfcc0dcbb1c0e89386c1d6f0d388ee44593372",
       "message": "Fix weights accuracy (#13720)",
       "date": "2026-11-10T12:02:28Z",
@@ -416,6 +422,22 @@
     }
   ],
   "prs": [
+    {
+      "number": 14120,
+      "title": "Nested error on message queue was not being mapped",
+      "state": "OPEN",
+      "created_at": "2026-12-04T18:27:57Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "franciscoaguirre",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14120",
+      "ready_for_review_at": "2026-12-04T18:27:57Z",
+      "reviews": [],
+      "comments": [],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
     {
       "number": 14097,
       "title": "Fix XCM refund formula, make it explicit and easier to read",
@@ -9167,6 +9189,36 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14121,
+      "pr_title": "[stable2512 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "reviewed_at": "2026-12-05T03:27:22Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14121"
+    },
+    {
+      "pr_number": 14124,
+      "pr_title": "[stable2609 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "reviewed_at": "2026-12-04T22:05:50Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14124"
+    },
+    {
+      "pr_number": 14125,
+      "pr_title": "[stable2611 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "reviewed_at": "2026-12-04T22:05:41Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14125"
+    },
+    {
+      "pr_number": 14123,
+      "pr_title": "[stable2606 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "reviewed_at": "2026-12-04T21:50:23Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14123"
+    },
+    {
+      "pr_number": 14122,
+      "pr_title": "[stable2603 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
+      "reviewed_at": "2026-12-04T21:28:23Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14122"
+    },
     {
       "pr_number": 13935,
       "pr_title": "frame-support: Allow `cfg`-exclusive pallets to share an index",
