@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T11:02:56.749Z",
+  "generated_at": "2026-12-07T12:07:42.110Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1635,
+    "total_commits": 1636,
     "total_prs": 1851,
     "total_merged_prs": 1048,
-    "total_reviews": 2534
+    "total_reviews": 2535
   },
   "leaderboard": {
     "overall": [
@@ -57,8 +57,8 @@
         "commits": 88,
         "prs": 133,
         "merged_prs": 84,
-        "reviews": 212,
-        "score": 2229
+        "reviews": 213,
+        "score": 2232
       },
       {
         "name": "Szegoo",
@@ -540,8 +540,8 @@
           "commits": 88,
           "prs": 133,
           "merged_prs": 84,
-          "reviews": 212,
-          "score": 2229
+          "reviews": 213,
+          "score": 2232
         },
         {
           "name": "jsidorenko",
@@ -2463,11 +2463,11 @@
           "name": "daiagi",
           "github": "daiagi",
           "cohort": "PBA 4 Hong Kong 2024",
-          "commits": 0,
+          "commits": 1,
           "prs": 2,
           "merged_prs": 0,
           "reviews": 1,
-          "score": 13
+          "score": 14
         },
         {
           "name": "asoliman92",
@@ -17626,6 +17626,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 1407,
+                    "pr_title": "Release 2.7.1",
+                    "reviewed_at": "2026-12-06T18:59:44Z",
+                    "url": "https://github.com/polkadot-fellows/runtimes/pull/1407"
+                  },
                   {
                     "pr_number": 1378,
                     "pr_title": "Release 2.6.0",
@@ -141345,7 +141351,14 @@
             "paritytech/polkadot-sdk": {
               "category": "sdk",
               "contributions": {
-                "commits": [],
+                "commits": [
+                  {
+                    "sha": "2d28460eaf873d6a558317463fb5a570896adb3e",
+                    "message": "xcm: fee traders handle a zero fee or refund (#13964)",
+                    "date": "2026-12-07T10:05:45Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/2d28460eaf873d6a558317463fb5a570896adb3e"
+                  }
+                ],
                 "prs": [
                   {
                     "number": 13964,

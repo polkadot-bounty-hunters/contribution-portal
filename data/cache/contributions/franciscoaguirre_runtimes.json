@@ -1447,6 +1447,12 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 1407,
+      "pr_title": "Release 2.7.1",
+      "reviewed_at": "2026-12-06T18:59:44Z",
+      "url": "https://github.com/polkadot-fellows/runtimes/pull/1407"
+    },
+    {
       "pr_number": 1378,
       "pr_title": "Release 2.6.0",
       "reviewed_at": "2026-11-19T05:08:00Z",

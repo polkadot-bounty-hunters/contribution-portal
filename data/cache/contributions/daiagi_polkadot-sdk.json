@@ -1,5 +1,12 @@
 {
-  "commits": [],
+  "commits": [
+    {
+      "sha": "2d28460eaf873d6a558317463fb5a570896adb3e",
+      "message": "xcm: fee traders handle a zero fee or refund (#13964)",
+      "date": "2026-12-07T10:05:45Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/2d28460eaf873d6a558317463fb5a570896adb3e"
+    }
+  ],
   "prs": [
     {
       "number": 13964,
