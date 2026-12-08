@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "d934f3331617236d4cbca2b5b69c52fa689c8734",
+      "message": "Clarify that scheduler priority never bypasses MaximumWeight (#14014)",
+      "date": "2026-12-07T16:53:19Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/d934f3331617236d4cbca2b5b69c52fa689c8734"
+    },
+    {
       "sha": "913974288a48522bcd9159583c1a0dff9b68ffd8",
       "message": "frame-system: apply call filter to AuthorizeCall origin (#13365)",
       "date": "2026-11-26T16:40:28Z",
