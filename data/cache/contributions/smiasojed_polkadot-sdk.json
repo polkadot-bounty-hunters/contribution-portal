@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "39ec6012b742e8eac7753de9087f796a353b58fc",
+      "message": "Add native burn to system precompile (#13839)",
+      "date": "2026-12-08T20:28:42Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/39ec6012b742e8eac7753de9087f796a353b58fc"
+    },
+    {
       "sha": "567e35b8bc433f45b2caa35ef2b73bd2f72b90c6",
       "message": "[pallet-revive] Fix EXTCODESIZE and EXTCODEHASH for mocked addresses (#10911)",
       "date": "2026-02-05T10:14:43Z",

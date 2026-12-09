@@ -9190,6 +9190,18 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 14174,
+      "pr_title": "Update `scale-codec` & `bounded-collections`",
+      "reviewed_at": "2026-12-09T13:13:52Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14174"
+    },
+    {
+      "pr_number": 14169,
+      "pr_title": "Make PVF logging optional",
+      "reviewed_at": "2026-12-08T22:36:11Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14169"
+    },
+    {
       "pr_number": 14121,
       "pr_title": "[stable2512 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
       "reviewed_at": "2026-12-05T03:27:22Z",

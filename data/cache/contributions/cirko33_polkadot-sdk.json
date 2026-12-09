@@ -1074,6 +1074,12 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 14226,
+      "pr_title": "nomination-pools: check stash_killed in pool_withdraw_unbonded",
+      "reviewed_at": "2026-12-09T14:29:17Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14226"
+    },
+    {
       "pr_number": 13722,
       "pr_title": "EPMB: determine the signed base deposit at registration",
       "reviewed_at": "2026-11-05T09:18:25Z",

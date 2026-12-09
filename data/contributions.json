@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T13:58:38.317Z",
+  "generated_at": "2026-12-09T15:20:48.480Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1637,
-    "total_prs": 1852,
+    "total_commits": 1638,
+    "total_prs": 1855,
     "total_merged_prs": 1048,
-    "total_reviews": 2535
+    "total_reviews": 2539
   },
   "leaderboard": {
     "overall": [
@@ -15,10 +15,10 @@
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 266,
-        "prs": 208,
+        "prs": 209,
         "merged_prs": 149,
-        "reviews": 255,
-        "score": 3561
+        "reviews": 256,
+        "score": 3569
       },
       {
         "name": "pgherveou",
@@ -57,8 +57,8 @@
         "commits": 88,
         "prs": 133,
         "merged_prs": 84,
-        "reviews": 213,
-        "score": 2232
+        "reviews": 215,
+        "score": 2238
       },
       {
         "name": "Szegoo",
@@ -115,10 +115,10 @@
         "github": "karolk91",
         "cohort": "PBA 5 Singapore 2024",
         "commits": 22,
-        "prs": 35,
+        "prs": 36,
         "merged_prs": 21,
         "reviews": 103,
-        "score": 716
+        "score": 721
       },
       {
         "name": "rossbulat",
@@ -187,8 +187,8 @@
         "commits": 16,
         "prs": 41,
         "merged_prs": 2,
-        "reviews": 27,
-        "score": 322
+        "reviews": 28,
+        "score": 325
       },
       {
         "name": "muraca",
@@ -214,11 +214,11 @@
         "name": "smiasojed",
         "github": "smiasojed",
         "cohort": "PBA 2 BA 2023",
-        "commits": 8,
+        "commits": 9,
         "prs": 12,
         "merged_prs": 6,
         "reviews": 56,
-        "score": 296
+        "score": 297
       },
       {
         "name": "tonyalaribe",
@@ -341,6 +341,16 @@
         "score": 101
       },
       {
+        "name": "P1sar",
+        "github": "P1sar",
+        "cohort": "PBA 6 Lucerne 2025",
+        "commits": 4,
+        "prs": 6,
+        "merged_prs": 1,
+        "reviews": 18,
+        "score": 98
+      },
+      {
         "name": "Aideepakchaudhary",
         "github": "Aideepakchaudhary",
         "cohort": "PBA 5 Singapore 2024",
@@ -359,16 +369,6 @@
         "merged_prs": 4,
         "reviews": 5,
         "score": 94
-      },
-      {
-        "name": "P1sar",
-        "github": "P1sar",
-        "cohort": "PBA 6 Lucerne 2025",
-        "commits": 4,
-        "prs": 5,
-        "merged_prs": 1,
-        "reviews": 18,
-        "score": 93
       },
       {
         "name": "castillax",
@@ -518,10 +518,10 @@
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 266,
-          "prs": 208,
+          "prs": 209,
           "merged_prs": 149,
-          "reviews": 255,
-          "score": 3561
+          "reviews": 256,
+          "score": 3569
         },
         {
           "name": "ank4n",
@@ -540,8 +540,8 @@
           "commits": 88,
           "prs": 133,
           "merged_prs": 84,
-          "reviews": 213,
-          "score": 2232
+          "reviews": 215,
+          "score": 2238
         },
         {
           "name": "jsidorenko",
@@ -979,11 +979,11 @@
           "name": "smiasojed",
           "github": "smiasojed",
           "cohort": "PBA 2 BA 2023",
-          "commits": 8,
+          "commits": 9,
           "prs": 12,
           "merged_prs": 6,
           "reviews": 56,
-          "score": 296
+          "score": 297
         },
         {
           "name": "Overkillus",
@@ -3106,10 +3106,10 @@
           "github": "karolk91",
           "cohort": "PBA 5 Singapore 2024",
           "commits": 22,
-          "prs": 35,
+          "prs": 36,
           "merged_prs": 21,
           "reviews": 103,
-          "score": 716
+          "score": 721
         },
         {
           "name": "Krayt78",
@@ -4348,10 +4348,10 @@
           "github": "P1sar",
           "cohort": "PBA 6 Lucerne 2025",
           "commits": 4,
-          "prs": 5,
+          "prs": 6,
           "merged_prs": 1,
           "reviews": 18,
-          "score": 93
+          "score": 98
         },
         {
           "name": "castillax",
@@ -5122,8 +5122,8 @@
           "commits": 16,
           "prs": 41,
           "merged_prs": 2,
-          "reviews": 27,
-          "score": 322
+          "reviews": 28,
+          "score": 325
         },
         {
           "name": "agustinustheo",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 73.28472632305963,
+    "average_review_time_hours": 73.22792378364386,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5617,10 +5617,10 @@
       },
       {
         "reviewer": "bkchr",
-        "review_count": 721,
-        "approved_count": 415,
-        "avg_time_to_review_hours": 45.54618209876544,
-        "approval_rate": 57.558945908460466
+        "review_count": 722,
+        "approved_count": 416,
+        "avg_time_to_review_hours": 45.29522559852671,
+        "approval_rate": 57.61772853185596
       },
       {
         "reviewer": "bkontur",
@@ -5693,18 +5693,18 @@
         "approval_rate": 35.57046979865772
       },
       {
+        "reviewer": "skunert",
+        "review_count": 135,
+        "approved_count": 89,
+        "avg_time_to_review_hours": 95.69718954248366,
+        "approval_rate": 65.92592592592592
+      },
+      {
         "reviewer": "xermicus",
         "review_count": 135,
         "approved_count": 94,
         "avg_time_to_review_hours": 40.51966845878136,
         "approval_rate": 69.62962962962963
-      },
-      {
-        "reviewer": "skunert",
-        "review_count": 134,
-        "approved_count": 88,
-        "avg_time_to_review_hours": 95.69718954248366,
-        "approval_rate": 65.67164179104478
       },
       {
         "reviewer": "gpestana",
@@ -5745,8 +5745,8 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 81.79084772935481,
-        "pr_count": 849,
+        "avg_review_time_hours": 81.69476797385623,
+        "pr_count": 850,
         "merged_count": 672
       },
       {
@@ -15110,6 +15110,18 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14174,
+                    "pr_title": "Update `scale-codec` & `bounded-collections`",
+                    "reviewed_at": "2026-12-09T13:13:52Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14174"
+                  },
+                  {
+                    "pr_number": 14169,
+                    "pr_title": "Make PVF logging optional",
+                    "reviewed_at": "2026-12-08T22:36:11Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14169"
+                  },
                   {
                     "pr_number": 14121,
                     "pr_title": "[stable2512 Backport #14097] Fix XCM refund formula, make it explicit and easier to read",
@@ -40596,6 +40608,38 @@
                 ],
                 "prs": [
                   {
+                    "number": 14231,
+                    "title": "fatxpool: stop tracking transactions rejected at submission in events metrics",
+                    "state": "OPEN",
+                    "created_at": "2026-12-09T12:53:55Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "michalkucharczyk",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14231",
+                    "ready_for_review_at": "2026-12-09T12:53:55Z",
+                    "reviews": [
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-09T13:01:18Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "iulianbarbu",
+                        "submitted_at": "2026-12-09T13:16:37Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "skunert",
+                        "submitted_at": "2026-12-09T13:33:43Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [],
+                    "time_to_first_review_hours": 0.12305555555555556,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 14107,
                     "title": "consensus-common: take parachain head streams as arguments",
                     "state": "OPEN",
@@ -49313,6 +49357,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14169,
+                    "pr_title": "Make PVF logging optional",
+                    "reviewed_at": "2026-12-08T22:36:11Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14169"
+                  },
                   {
                     "pr_number": 14036,
                     "pr_title": "fatxpool: clear bans on reorg",
@@ -108486,6 +108536,12 @@
               "contributions": {
                 "commits": [
                   {
+                    "sha": "39ec6012b742e8eac7753de9087f796a353b58fc",
+                    "message": "Add native burn to system precompile (#13839)",
+                    "date": "2026-12-08T20:28:42Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/39ec6012b742e8eac7753de9087f796a353b58fc"
+                  },
+                  {
                     "sha": "567e35b8bc433f45b2caa35ef2b73bd2f72b90c6",
                     "message": "[pallet-revive] Fix EXTCODESIZE and EXTCODEHASH for mocked addresses (#10911)",
                     "date": "2026-02-05T10:14:43Z",
@@ -153353,6 +153409,27 @@
                 ],
                 "prs": [
                   {
+                    "number": 14232,
+                    "title": "bulletin chain pallets & westend runtime migration to SDK",
+                    "state": "OPEN",
+                    "created_at": "2026-12-09T13:44:39Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "karolk91",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14232",
+                    "ready_for_review_at": null,
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "cla-bot-2021[bot]",
+                        "commented_at": "2026-12-09T13:45:14Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 12970,
                     "title": "Fix `paras_registrar::schedule_code_upgrade` benchmark for runtimes below MAX_CODE_SIZE",
                     "state": "OPEN",
@@ -171319,6 +171396,27 @@
                 ],
                 "prs": [
                   {
+                    "number": 14228,
+                    "title": "statement-store: read subscription initial set lazily and bound replay memory",
+                    "state": "OPEN",
+                    "created_at": "2026-12-09T09:53:17Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "P1sar",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14228",
+                    "ready_for_review_at": "2026-12-09T09:53:17Z",
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-09T12:54:15Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 12874,
                     "title": "Statement-store: remove unused public method `StatementHandler::propagate_statement`",
                     "state": "MERGED",
@@ -176013,6 +176111,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14226,
+                    "pr_title": "nomination-pools: check stash_killed in pool_withdraw_unbonded",
+                    "reviewed_at": "2026-12-09T14:29:17Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14226"
+                  },
                   {
                     "pr_number": 13722,
                     "pr_title": "EPMB: determine the signed base deposit at registration",
