@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "f3bff60c38d49c5513e98e5b3386244af7159ffa",
+      "message": "fatxpool: stop tracking transactions rejected at submission in events metrics (#14231)",
+      "date": "2026-12-09T16:18:11Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/f3bff60c38d49c5513e98e5b3386244af7159ffa"
+    },
+    {
       "sha": "65a43080b1088103be2b7451f2694f3d72594004",
       "message": "PoV size reclaim fix (#10215)",
       "date": "2026-12-02T07:44:05Z",
@@ -1073,11 +1079,11 @@
     {
       "number": 14231,
       "title": "fatxpool: stop tracking transactions rejected at submission in events metrics",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-09T12:53:55Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merged_by": null,
+      "closed_at": "2026-12-09T18:34:28Z",
+      "merged_at": "2026-12-09T18:34:28Z",
+      "merged_by": "michalkucharczyk",
       "author": "michalkucharczyk",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14231",
       "ready_for_review_at": "2026-12-09T12:53:55Z",
@@ -1096,11 +1102,16 @@
           "reviewer": "skunert",
           "submitted_at": "2026-12-09T13:33:43Z",
           "state": "APPROVED"
+        },
+        {
+          "reviewer": "lexnv",
+          "submitted_at": "2026-12-09T14:19:06Z",
+          "state": "APPROVED"
         }
       ],
       "comments": [],
       "time_to_first_review_hours": 0.12305555555555556,
-      "time_to_merge_hours": null
+      "time_to_merge_hours": 5.675833333333333
     },
     {
       "number": 14107,

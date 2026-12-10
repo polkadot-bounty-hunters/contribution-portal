@@ -41,7 +41,7 @@
       "comments": [
         {
           "commenter": "paritytech-workflow-stopper[bot]",
-          "commented_at": "2026-12-09T12:54:15Z"
+          "commented_at": "2026-12-09T15:14:29Z"
         }
       ],
       "time_to_first_review_hours": null,
@@ -204,6 +204,12 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14238,
+      "pr_title": "statement-store: index only Kademlia peers in the DHT index",
+      "reviewed_at": "2026-12-10T12:53:54Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14238"
+    },
     {
       "pr_number": 13904,
       "pr_title": "statement-store: reject statements without topics",

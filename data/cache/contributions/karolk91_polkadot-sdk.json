@@ -96,15 +96,100 @@
       "merged_by": null,
       "author": "karolk91",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14232",
-      "ready_for_review_at": null,
-      "reviews": [],
+      "ready_for_review_at": "2026-12-09T13:44:39Z",
+      "reviews": [
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T12:30:29Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T12:40:07Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T12:43:16Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "karolk91",
+          "submitted_at": "2026-12-10T12:45:50Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "karolk91",
+          "submitted_at": "2026-12-10T12:48:41Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T13:50:43Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T14:11:25Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T14:15:04Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "karolk91",
+          "submitted_at": "2026-12-10T15:11:41Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "karolk91",
+          "submitted_at": "2026-12-10T15:12:04Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T15:23:30Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T15:28:33Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T15:33:49Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T15:48:44Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "karolk91",
+          "submitted_at": "2026-12-10T16:06:26Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-10T16:15:18Z",
+          "state": "COMMENTED"
+        }
+      ],
       "comments": [
         {
           "commenter": "cla-bot-2021[bot]",
           "commented_at": "2026-12-09T13:45:14Z"
+        },
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-10T10:39:04Z"
         }
       ],
-      "time_to_first_review_hours": null,
+      "time_to_first_review_hours": 22.76388888888889,
       "time_to_merge_hours": null
     },
     {
@@ -1728,6 +1813,12 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14232,
+      "pr_title": "bulletin chain pallets & westend runtime migration to SDK",
+      "reviewed_at": "2026-12-10T16:15:18Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14232"
+    },
     {
       "pr_number": 13411,
       "pr_title": "[XCMP/HRMP] fix `last_processed_block` update",
