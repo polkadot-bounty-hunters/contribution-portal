@@ -1814,6 +1814,12 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 14259,
+      "pr_title": "Apply depth limits globally + decrease the depth limit",
+      "reviewed_at": "2026-12-11T14:10:46Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14259"
+    },
+    {
       "pr_number": 14232,
       "pr_title": "bulletin chain pallets & westend runtime migration to SDK",
       "reviewed_at": "2026-12-10T16:15:18Z",

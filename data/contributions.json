@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T17:32:05.196Z",
+  "generated_at": "2026-12-11T18:46:01.277Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1639,
-    "total_prs": 1856,
+    "total_commits": 1642,
+    "total_prs": 1857,
     "total_merged_prs": 1049,
-    "total_reviews": 2543
+    "total_reviews": 2551
   },
   "leaderboard": {
     "overall": [
@@ -15,10 +15,10 @@
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 267,
-        "prs": 209,
+        "prs": 210,
         "merged_prs": 150,
         "reviews": 256,
-        "score": 3580
+        "score": 3585
       },
       {
         "name": "pgherveou",
@@ -54,11 +54,11 @@
         "name": "franciscoaguirre",
         "github": "franciscoaguirre",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 88,
+        "commits": 89,
         "prs": 133,
         "merged_prs": 84,
-        "reviews": 216,
-        "score": 2241
+        "reviews": 222,
+        "score": 2260
       },
       {
         "name": "Szegoo",
@@ -117,8 +117,8 @@
         "commits": 22,
         "prs": 36,
         "merged_prs": 21,
-        "reviews": 104,
-        "score": 724
+        "reviews": 105,
+        "score": 727
       },
       {
         "name": "rossbulat",
@@ -184,11 +184,11 @@
         "name": "cirko33",
         "github": "cirko33",
         "cohort": "PBA 7 Bali 2025",
-        "commits": 16,
+        "commits": 18,
         "prs": 42,
         "merged_prs": 2,
-        "reviews": 28,
-        "score": 330
+        "reviews": 29,
+        "score": 335
       },
       {
         "name": "muraca",
@@ -518,10 +518,10 @@
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 267,
-          "prs": 209,
+          "prs": 210,
           "merged_prs": 150,
           "reviews": 256,
-          "score": 3580
+          "score": 3585
         },
         {
           "name": "ank4n",
@@ -537,11 +537,11 @@
           "name": "franciscoaguirre",
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 88,
+          "commits": 89,
           "prs": 133,
           "merged_prs": 84,
-          "reviews": 216,
-          "score": 2241
+          "reviews": 222,
+          "score": 2260
         },
         {
           "name": "jsidorenko",
@@ -3108,8 +3108,8 @@
           "commits": 22,
           "prs": 36,
           "merged_prs": 21,
-          "reviews": 104,
-          "score": 724
+          "reviews": 105,
+          "score": 727
         },
         {
           "name": "Krayt78",
@@ -5119,11 +5119,11 @@
           "name": "cirko33",
           "github": "cirko33",
           "cohort": "PBA 7 Bali 2025",
-          "commits": 16,
+          "commits": 18,
           "prs": 42,
           "merged_prs": 2,
-          "reviews": 28,
-          "score": 330
+          "reviews": 29,
+          "score": 335
         },
         {
           "name": "agustinustheo",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 73.188774028101,
+    "average_review_time_hours": 73.13207665805338,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5617,10 +5617,10 @@
       },
       {
         "reviewer": "bkchr",
-        "review_count": 722,
-        "approved_count": 416,
-        "avg_time_to_review_hours": 45.29522559852671,
-        "approval_rate": 57.61772853185596
+        "review_count": 723,
+        "approved_count": 417,
+        "avg_time_to_review_hours": 45.046620879120894,
+        "approval_rate": 57.676348547717836
       },
       {
         "reviewer": "bkontur",
@@ -5745,8 +5745,8 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 81.62551899725813,
-        "pr_count": 851,
+        "avg_review_time_hours": 81.52977210485133,
+        "pr_count": 852,
         "merged_count": 673
       },
       {
@@ -5921,6 +5921,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "19564ddfd4e7fd3aecc8463c0aacc9b0e2d2abd8",
+                    "message": "Nested error on message queue was not being mapped (#14120)",
+                    "date": "2026-12-11T04:08:17Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/19564ddfd4e7fd3aecc8463c0aacc9b0e2d2abd8"
+                  },
                   {
                     "sha": "ab21010751c85b283cc0940aea354af4f8f3d29f",
                     "message": "Fix XCM refund formula, make it explicit and easier to read (#14097)",
@@ -15111,6 +15117,42 @@
                 "issues": [],
                 "reviews": [
                   {
+                    "pr_number": 14286,
+                    "pr_title": "FRAME: Introduce a max dispatch depth",
+                    "reviewed_at": "2026-12-11T16:30:27Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14286"
+                  },
+                  {
+                    "pr_number": 14262,
+                    "pr_title": "pallet-preimages: Deny re-upload of preimages",
+                    "reviewed_at": "2026-12-11T14:53:00Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14262"
+                  },
+                  {
+                    "pr_number": 14259,
+                    "pr_title": "Apply depth limits globally + decrease the depth limit",
+                    "reviewed_at": "2026-12-11T14:10:46Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14259"
+                  },
+                  {
+                    "pr_number": 14266,
+                    "pr_title": "xcm-executor: pay for the end-of-message refund through BuyExecution and PayFees",
+                    "reviewed_at": "2026-12-11T12:39:02Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14266"
+                  },
+                  {
+                    "pr_number": 14261,
+                    "pr_title": "Remove `pallet-contracts`",
+                    "reviewed_at": "2026-12-11T10:47:38Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14261"
+                  },
+                  {
+                    "pr_number": 14258,
+                    "pr_title": "UMP: Store the size of the Pending queue",
+                    "reviewed_at": "2026-12-11T09:01:29Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14258"
+                  },
+                  {
                     "pr_number": 14174,
                     "pr_title": "Update `scale-codec` & `bounded-collections`",
                     "reviewed_at": "2026-12-09T13:13:52Z",
@@ -17641,7 +17683,7 @@
                   {
                     "pr_number": 1413,
                     "pr_title": "Release 2.7.2",
-                    "reviewed_at": "2026-12-10T13:33:28Z",
+                    "reviewed_at": "2026-12-10T18:09:58Z",
                     "url": "https://github.com/polkadot-fellows/runtimes/pull/1413"
                   },
                   {
@@ -40619,6 +40661,28 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14288,
+                    "title": "sc-client-db: key index maps by usize to avoid u32 truncation",
+                    "state": "OPEN",
+                    "created_at": "2026-12-11T15:50:11Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "michalkucharczyk",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14288",
+                    "ready_for_review_at": "2026-12-11T15:50:11Z",
+                    "reviews": [
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-11T15:53:08Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [],
+                    "time_to_first_review_hours": 0.049166666666666664,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 14231,
                     "title": "fatxpool: stop tracking transactions rejected at submission in events metrics",
@@ -155159,6 +155223,12 @@
                 "issues": [],
                 "reviews": [
                   {
+                    "pr_number": 14259,
+                    "pr_title": "Apply depth limits globally + decrease the depth limit",
+                    "reviewed_at": "2026-12-11T14:10:46Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14259"
+                  },
+                  {
                     "pr_number": 14232,
                     "pr_title": "bulletin chain pallets & westend runtime migration to SDK",
                     "reviewed_at": "2026-12-10T16:15:18Z",
@@ -175159,6 +175229,18 @@
               "contributions": {
                 "commits": [
                   {
+                    "sha": "e375bd24340c230446e0aec90668130c43603bfb",
+                    "message": "Registrar: retry refused reports (#13880)",
+                    "date": "2026-12-11T12:57:54Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/e375bd24340c230446e0aec90668130c43603bfb"
+                  },
+                  {
+                    "sha": "acd51a168ce48052d4526b3475f9041f1cc64244",
+                    "message": "Registrar: relayed para requests (#13807)",
+                    "date": "2026-12-10T22:41:43Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/acd51a168ce48052d4526b3475f9041f1cc64244"
+                  },
+                  {
                     "sha": "503f3c4fb5e67a277c1e9e65725c77e9fe7e8889",
                     "message": "accumulate-and-forward: make send_native benchmark measure a successful forward (#13851)",
                     "date": "2026-12-01T14:51:54Z",
@@ -176231,6 +176313,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14287,
+                    "pr_title": "child-bounties: Remove old fee before adding new one",
+                    "reviewed_at": "2026-12-11T17:50:09Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14287"
+                  },
                   {
                     "pr_number": 14226,
                     "pr_title": "nomination-pools: check stash_killed in pool_withdraw_unbonded",

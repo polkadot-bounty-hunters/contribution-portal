@@ -1,6 +1,18 @@
 {
   "commits": [
     {
+      "sha": "e375bd24340c230446e0aec90668130c43603bfb",
+      "message": "Registrar: retry refused reports (#13880)",
+      "date": "2026-12-11T12:57:54Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/e375bd24340c230446e0aec90668130c43603bfb"
+    },
+    {
+      "sha": "acd51a168ce48052d4526b3475f9041f1cc64244",
+      "message": "Registrar: relayed para requests (#13807)",
+      "date": "2026-12-10T22:41:43Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/acd51a168ce48052d4526b3475f9041f1cc64244"
+    },
+    {
       "sha": "503f3c4fb5e67a277c1e9e65725c77e9fe7e8889",
       "message": "accumulate-and-forward: make send_native benchmark measure a successful forward (#13851)",
       "date": "2026-12-01T14:51:54Z",
@@ -1073,6 +1085,12 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14287,
+      "pr_title": "child-bounties: Remove old fee before adding new one",
+      "reviewed_at": "2026-12-11T17:50:09Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14287"
+    },
     {
       "pr_number": 14226,
       "pr_title": "nomination-pools: check stash_killed in pool_withdraw_unbonded",

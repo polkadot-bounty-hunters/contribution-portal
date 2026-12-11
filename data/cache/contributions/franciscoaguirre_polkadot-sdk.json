@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "19564ddfd4e7fd3aecc8463c0aacc9b0e2d2abd8",
+      "message": "Nested error on message queue was not being mapped (#14120)",
+      "date": "2026-12-11T04:08:17Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/19564ddfd4e7fd3aecc8463c0aacc9b0e2d2abd8"
+    },
+    {
       "sha": "ab21010751c85b283cc0940aea354af4f8f3d29f",
       "message": "Fix XCM refund formula, make it explicit and easier to read (#14097)",
       "date": "2026-12-04T19:57:03Z",
@@ -9189,6 +9195,42 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14286,
+      "pr_title": "FRAME: Introduce a max dispatch depth",
+      "reviewed_at": "2026-12-11T16:30:27Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14286"
+    },
+    {
+      "pr_number": 14262,
+      "pr_title": "pallet-preimages: Deny re-upload of preimages",
+      "reviewed_at": "2026-12-11T14:53:00Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14262"
+    },
+    {
+      "pr_number": 14259,
+      "pr_title": "Apply depth limits globally + decrease the depth limit",
+      "reviewed_at": "2026-12-11T14:10:46Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14259"
+    },
+    {
+      "pr_number": 14266,
+      "pr_title": "xcm-executor: pay for the end-of-message refund through BuyExecution and PayFees",
+      "reviewed_at": "2026-12-11T12:39:02Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14266"
+    },
+    {
+      "pr_number": 14261,
+      "pr_title": "Remove `pallet-contracts`",
+      "reviewed_at": "2026-12-11T10:47:38Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14261"
+    },
+    {
+      "pr_number": 14258,
+      "pr_title": "UMP: Store the size of the Pending queue",
+      "reviewed_at": "2026-12-11T09:01:29Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14258"
+    },
     {
       "pr_number": 14174,
       "pr_title": "Update `scale-codec` & `bounded-collections`",

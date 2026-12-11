@@ -1077,6 +1077,28 @@
   ],
   "prs": [
     {
+      "number": 14288,
+      "title": "sc-client-db: key index maps by usize to avoid u32 truncation",
+      "state": "OPEN",
+      "created_at": "2026-12-11T15:50:11Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "michalkucharczyk",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14288",
+      "ready_for_review_at": "2026-12-11T15:50:11Z",
+      "reviews": [
+        {
+          "reviewer": "bkchr",
+          "submitted_at": "2026-12-11T15:53:08Z",
+          "state": "APPROVED"
+        }
+      ],
+      "comments": [],
+      "time_to_first_review_hours": 0.049166666666666664,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14231,
       "title": "fatxpool: stop tracking transactions rejected at submission in events metrics",
       "state": "MERGED",
