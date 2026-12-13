@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "c1fffe5c5d4e81bd0611a2ef428f6a09f18b24e2",
+      "message": "bulletin chain pallets & westend runtime migration to SDK (#14232)",
+      "date": "2026-12-12T10:59:25Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/c1fffe5c5d4e81bd0611a2ef428f6a09f18b24e2"
+    },
+    {
       "sha": "91d93d4ebc6d441d8e93f4a5d5fc368a494d8f78",
       "message": "sp-database: aggregate same-key refcount ops within a transaction (#12106)",
       "date": "2026-07-17T15:58:39Z",

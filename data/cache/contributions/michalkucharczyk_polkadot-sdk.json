@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "fa78308f4e78e0583f439c493995577f704fa3a7",
+      "message": "consensus-common: take parachain head streams as arguments (#14107)",
+      "date": "2026-12-11T19:23:07Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/fa78308f4e78e0583f439c493995577f704fa3a7"
+    },
+    {
       "sha": "f3bff60c38d49c5513e98e5b3386244af7159ffa",
       "message": "fatxpool: stop tracking transactions rejected at submission in events metrics (#14231)",
       "date": "2026-12-09T16:18:11Z",
@@ -1077,11 +1083,27 @@
   ],
   "prs": [
     {
+      "number": 14290,
+      "title": "grandpa: ask several random peers ahead of us to help catch up",
+      "state": "OPEN",
+      "created_at": "2026-12-11T20:51:17Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "michalkucharczyk",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14290",
+      "ready_for_review_at": "2026-12-11T20:51:17Z",
+      "reviews": [],
+      "comments": [],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14288,
       "title": "sc-client-db: key index maps by usize to avoid u32 truncation",
-      "state": "OPEN",
+      "state": "CLOSED",
       "created_at": "2026-12-11T15:50:11Z",
-      "closed_at": null,
+      "closed_at": "2026-12-11T20:53:31Z",
       "merged_at": null,
       "merged_by": null,
       "author": "michalkucharczyk",
@@ -1094,7 +1116,12 @@
           "state": "APPROVED"
         }
       ],
-      "comments": [],
+      "comments": [
+        {
+          "commenter": "bkchr",
+          "commented_at": "2026-12-11T20:53:31Z"
+        }
+      ],
       "time_to_first_review_hours": 0.049166666666666664,
       "time_to_merge_hours": null
     },

@@ -1088,7 +1088,7 @@
     {
       "pr_number": 14287,
       "pr_title": "child-bounties: Remove old fee before adding new one",
-      "reviewed_at": "2026-12-11T17:50:09Z",
+      "reviewed_at": "2026-12-11T20:24:22Z",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14287"
     },
     {
