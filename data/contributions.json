@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T16:36:50.126Z",
+  "generated_at": "2026-12-14T17:58:29.404Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
     "total_commits": 1644,
-    "total_prs": 1859,
+    "total_prs": 1865,
     "total_merged_prs": 1049,
-    "total_reviews": 2551
+    "total_reviews": 2554
   },
   "leaderboard": {
     "overall": [
@@ -15,10 +15,10 @@
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 268,
-        "prs": 211,
+        "prs": 212,
         "merged_prs": 150,
-        "reviews": 256,
-        "score": 3591
+        "reviews": 257,
+        "score": 3599
       },
       {
         "name": "pgherveou",
@@ -41,6 +41,16 @@
         "score": 2444
       },
       {
+        "name": "franciscoaguirre",
+        "github": "franciscoaguirre",
+        "cohort": "PBA 1 Cambridge 2022",
+        "commits": 89,
+        "prs": 138,
+        "merged_prs": 84,
+        "reviews": 224,
+        "score": 2291
+      },
+      {
         "name": "liamaharon",
         "github": "liamaharon",
         "cohort": "PBA 2 BA 2023",
@@ -49,16 +59,6 @@
         "merged_prs": 88,
         "reviews": 245,
         "score": 2284
-      },
-      {
-        "name": "franciscoaguirre",
-        "github": "franciscoaguirre",
-        "cohort": "PBA 1 Cambridge 2022",
-        "commits": 89,
-        "prs": 134,
-        "merged_prs": 84,
-        "reviews": 222,
-        "score": 2265
       },
       {
         "name": "Szegoo",
@@ -115,10 +115,10 @@
         "github": "karolk91",
         "cohort": "PBA 5 Singapore 2024",
         "commits": 23,
-        "prs": 36,
+        "prs": 37,
         "merged_prs": 21,
         "reviews": 105,
-        "score": 728
+        "score": 733
       },
       {
         "name": "rossbulat",
@@ -518,10 +518,10 @@
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 268,
-          "prs": 211,
+          "prs": 212,
           "merged_prs": 150,
-          "reviews": 256,
-          "score": 3591
+          "reviews": 257,
+          "score": 3599
         },
         {
           "name": "ank4n",
@@ -538,10 +538,10 @@
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 89,
-          "prs": 134,
+          "prs": 138,
           "merged_prs": 84,
-          "reviews": 222,
-          "score": 2265
+          "reviews": 224,
+          "score": 2291
         },
         {
           "name": "jsidorenko",
@@ -3106,10 +3106,10 @@
           "github": "karolk91",
           "cohort": "PBA 5 Singapore 2024",
           "commits": 23,
-          "prs": 36,
+          "prs": 37,
           "merged_prs": 21,
           "reviews": 105,
-          "score": 728
+          "score": 733
         },
         {
           "name": "Krayt78",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 73.13207665805338,
+    "average_review_time_hours": 72.85252252252249,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5617,10 +5617,10 @@
       },
       {
         "reviewer": "bkchr",
-        "review_count": 723,
-        "approved_count": 417,
-        "avg_time_to_review_hours": 45.046620879120894,
-        "approval_rate": 57.676348547717836
+        "review_count": 725,
+        "approved_count": 419,
+        "avg_time_to_review_hours": 44.80230722525806,
+        "approval_rate": 57.793103448275865
       },
       {
         "reviewer": "bkontur",
@@ -5638,10 +5638,10 @@
       },
       {
         "reviewer": "acatangiu",
-        "review_count": 305,
-        "approved_count": 167,
-        "avg_time_to_review_hours": 79.82765555555555,
-        "approval_rate": 54.75409836065573
+        "review_count": 307,
+        "approved_count": 169,
+        "avg_time_to_review_hours": 78.27133986928104,
+        "approval_rate": 55.048859934853425
       },
       {
         "reviewer": "muharem",
@@ -5687,10 +5687,10 @@
       },
       {
         "reviewer": "joepetrowski",
-        "review_count": 149,
-        "approved_count": 53,
-        "avg_time_to_review_hours": 68.37472222222223,
-        "approval_rate": 35.57046979865772
+        "review_count": 152,
+        "approved_count": 56,
+        "avg_time_to_review_hours": 63.66847701149427,
+        "approval_rate": 36.84210526315789
       },
       {
         "reviewer": "skunert",
@@ -5745,8 +5745,8 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 81.52977210485133,
-        "pr_count": 852,
+        "avg_review_time_hours": 81.05834727084144,
+        "pr_count": 857,
         "merged_count": 673
       },
       {
@@ -6349,6 +6349,134 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14309,
+                    "title": "Remember the dispatch info of nested calls",
+                    "state": "OPEN",
+                    "created_at": "2026-12-14T12:39:07Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14309",
+                    "ready_for_review_at": "2026-12-14T12:39:07Z",
+                    "reviews": [
+                      {
+                        "reviewer": "serban300",
+                        "submitted_at": "2026-12-14T15:13:43Z",
+                        "state": "COMMENTED"
+                      }
+                    ],
+                    "comments": [],
+                    "time_to_first_review_hours": 2.5766666666666667,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14308,
+                    "title": "Increase ranges in benchmarks",
+                    "state": "OPEN",
+                    "created_at": "2026-12-14T12:11:41Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14308",
+                    "ready_for_review_at": "2026-12-14T12:11:41Z",
+                    "reviews": [
+                      {
+                        "reviewer": "joepetrowski",
+                        "submitted_at": "2026-12-14T12:13:59Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "acatangiu",
+                        "submitted_at": "2026-12-14T12:18:26Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-14T12:41:55Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "sandreim",
+                        "submitted_at": "2026-12-14T12:46:25Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [],
+                    "time_to_first_review_hours": 0.03833333333333333,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14307,
+                    "title": "Account for extrinsic length in CheckWeight",
+                    "state": "OPEN",
+                    "created_at": "2026-12-14T11:59:21Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14307",
+                    "ready_for_review_at": "2026-12-14T11:59:21Z",
+                    "reviews": [
+                      {
+                        "reviewer": "joepetrowski",
+                        "submitted_at": "2026-12-14T12:13:09Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-14T12:33:14Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": 0.23,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14302,
+                    "title": "Proxy and recovery hash call weight",
+                    "state": "OPEN",
+                    "created_at": "2026-12-14T11:00:33Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14302",
+                    "ready_for_review_at": "2026-12-14T11:00:33Z",
+                    "reviews": [
+                      {
+                        "reviewer": "acatangiu",
+                        "submitted_at": "2026-12-14T11:27:53Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "joepetrowski",
+                        "submitted_at": "2026-12-14T11:37:58Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "serban300",
+                        "submitted_at": "2026-12-14T12:29:12Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "sandreim",
+                        "submitted_at": "2026-12-14T12:57:39Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "franciscoaguirre",
+                        "submitted_at": "2026-12-14T15:13:10Z",
+                        "state": "COMMENTED"
+                      }
+                    ],
+                    "comments": [],
+                    "time_to_first_review_hours": 0.45555555555555555,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 14292,
                     "title": "Optimize encoding calls",
@@ -15132,6 +15260,18 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14302,
+                    "pr_title": "Proxy and recovery hash call weight",
+                    "reviewed_at": "2026-12-14T15:13:11Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14302"
+                  },
+                  {
+                    "pr_number": 14311,
+                    "pr_title": "UMP signal fixes",
+                    "reviewed_at": "2026-12-14T13:00:00Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14311"
+                  },
                   {
                     "pr_number": 14286,
                     "pr_title": "FRAME: Introduce a max dispatch depth",
@@ -40684,6 +40824,42 @@
                 ],
                 "prs": [
                   {
+                    "number": 14304,
+                    "title": "pvf: improve execute queue",
+                    "state": "OPEN",
+                    "created_at": "2026-12-14T11:05:32Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "michalkucharczyk",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14304",
+                    "ready_for_review_at": "2026-12-14T11:05:32Z",
+                    "reviews": [
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-14T11:25:46Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "lexnv",
+                        "submitted_at": "2026-12-14T15:46:14Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [
+                      {
+                        "commenter": "michalkucharczyk",
+                        "commented_at": "2026-12-14T11:58:25Z"
+                      },
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-14T14:33:23Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": 0.3372222222222222,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 14290,
                     "title": "grandpa: ask several random peers ahead of us to help catch up",
                     "state": "OPEN",
@@ -49481,6 +49657,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14305,
+                    "pr_title": "BABE: Fix bug when best block weight is deleted while importing another block ",
+                    "reviewed_at": "2026-12-14T12:58:10Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14305"
+                  },
                   {
                     "pr_number": 14169,
                     "pr_title": "Make PVF logging optional",
@@ -153544,6 +153726,31 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14316,
+                    "title": "Bulletin Westend: regenerate runtime weights",
+                    "state": "OPEN",
+                    "created_at": "2026-12-14T16:37:21Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "karolk91",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14316",
+                    "ready_for_review_at": null,
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "karolk91",
+                        "commented_at": "2026-12-14T16:37:36Z"
+                      },
+                      {
+                        "commenter": "github-actions[bot]",
+                        "commented_at": "2026-12-14T16:39:51Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 14232,
                     "title": "bulletin chain pallets & westend runtime migration to SDK",

@@ -1083,6 +1083,42 @@
   ],
   "prs": [
     {
+      "number": 14304,
+      "title": "pvf: improve execute queue",
+      "state": "OPEN",
+      "created_at": "2026-12-14T11:05:32Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "michalkucharczyk",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14304",
+      "ready_for_review_at": "2026-12-14T11:05:32Z",
+      "reviews": [
+        {
+          "reviewer": "bkchr",
+          "submitted_at": "2026-12-14T11:25:46Z",
+          "state": "APPROVED"
+        },
+        {
+          "reviewer": "lexnv",
+          "submitted_at": "2026-12-14T15:46:14Z",
+          "state": "APPROVED"
+        }
+      ],
+      "comments": [
+        {
+          "commenter": "michalkucharczyk",
+          "commented_at": "2026-12-14T11:58:25Z"
+        },
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-14T14:33:23Z"
+        }
+      ],
+      "time_to_first_review_hours": 0.3372222222222222,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14290,
       "title": "grandpa: ask several random peers ahead of us to help catch up",
       "state": "OPEN",
@@ -9880,6 +9916,12 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14305,
+      "pr_title": "BABE: Fix bug when best block weight is deleted while importing another block ",
+      "reviewed_at": "2026-12-14T12:58:10Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14305"
+    },
     {
       "pr_number": 14169,
       "pr_title": "Make PVF logging optional",
