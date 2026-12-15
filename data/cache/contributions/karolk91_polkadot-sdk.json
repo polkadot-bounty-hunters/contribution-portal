@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "fa713db568e35fb1f674d2256721ba42693ac41e",
+      "message": "Bulletin Westend: regenerate runtime weights (#14316)",
+      "date": "2026-12-14T22:25:30Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/fa713db568e35fb1f674d2256721ba42693ac41e"
+    },
+    {
       "sha": "c1fffe5c5d4e81bd0611a2ef428f6a09f18b24e2",
       "message": "bulletin chain pallets & westend runtime migration to SDK (#14232)",
       "date": "2026-12-12T10:59:25Z",
@@ -95,15 +101,26 @@
     {
       "number": 14316,
       "title": "Bulletin Westend: regenerate runtime weights",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-14T16:37:21Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merged_by": null,
+      "closed_at": "2026-12-14T23:49:07Z",
+      "merged_at": "2026-12-14T23:49:07Z",
+      "merged_by": "karolk91",
       "author": "karolk91",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14316",
-      "ready_for_review_at": null,
-      "reviews": [],
+      "ready_for_review_at": "2026-12-14T16:37:21Z",
+      "reviews": [
+        {
+          "reviewer": "bkontur",
+          "submitted_at": "2026-12-14T21:36:11Z",
+          "state": "APPROVED"
+        },
+        {
+          "reviewer": "franciscoaguirre",
+          "submitted_at": "2026-12-14T21:58:15Z",
+          "state": "APPROVED"
+        }
+      ],
       "comments": [
         {
           "commenter": "karolk91",
@@ -112,10 +129,14 @@
         {
           "commenter": "github-actions[bot]",
           "commented_at": "2026-12-14T16:39:51Z"
+        },
+        {
+          "commenter": "github-actions[bot]",
+          "commented_at": "2026-12-14T19:02:04Z"
         }
       ],
-      "time_to_first_review_hours": null,
-      "time_to_merge_hours": null
+      "time_to_first_review_hours": 4.980555555555555,
+      "time_to_merge_hours": 7.196111111111111
     },
     {
       "number": 14232,

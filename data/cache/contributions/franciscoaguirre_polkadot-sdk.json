@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "3526280d70d76359e0d899668001ced3f841733f",
+      "message": "Proxy and recovery hash call weight (#14302)",
+      "date": "2026-12-15T17:40:44Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/3526280d70d76359e0d899668001ced3f841733f"
+    },
+    {
       "sha": "19564ddfd4e7fd3aecc8463c0aacc9b0e2d2abd8",
       "message": "Nested error on message queue was not being mapped (#14120)",
       "date": "2026-12-11T04:08:17Z",
@@ -444,9 +450,39 @@
           "reviewer": "serban300",
           "submitted_at": "2026-12-14T15:13:43Z",
           "state": "COMMENTED"
+        },
+        {
+          "reviewer": "franciscoaguirre",
+          "submitted_at": "2026-12-15T03:57:23Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "franciscoaguirre",
+          "submitted_at": "2026-12-15T03:57:35Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "bkchr",
+          "submitted_at": "2026-12-15T12:29:07Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "franciscoaguirre",
+          "submitted_at": "2026-12-15T13:38:44Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "franciscoaguirre",
+          "submitted_at": "2026-12-15T13:49:32Z",
+          "state": "COMMENTED"
         }
       ],
-      "comments": [],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-15T04:02:53Z"
+        }
+      ],
       "time_to_first_review_hours": 2.5766666666666667,
       "time_to_merge_hours": null
     },
@@ -483,7 +519,12 @@
           "state": "APPROVED"
         }
       ],
-      "comments": [],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-15T16:07:52Z"
+        }
+      ],
       "time_to_first_review_hours": 0.03833333333333333,
       "time_to_merge_hours": null
     },
@@ -503,6 +544,11 @@
           "reviewer": "joepetrowski",
           "submitted_at": "2026-12-14T12:13:09Z",
           "state": "APPROVED"
+        },
+        {
+          "reviewer": "gui1117",
+          "submitted_at": "2026-12-14T17:57:20Z",
+          "state": "COMMENTED"
         }
       ],
       "comments": [
@@ -517,11 +563,11 @@
     {
       "number": 14302,
       "title": "Proxy and recovery hash call weight",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-14T11:00:33Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merged_by": null,
+      "closed_at": "2026-12-15T18:48:15Z",
+      "merged_at": "2026-12-15T18:48:15Z",
+      "merged_by": "franciscoaguirre",
       "author": "franciscoaguirre",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14302",
       "ready_for_review_at": "2026-12-14T11:00:33Z",
@@ -550,11 +596,26 @@
           "reviewer": "franciscoaguirre",
           "submitted_at": "2026-12-14T15:13:10Z",
           "state": "COMMENTED"
+        },
+        {
+          "reviewer": "serban300",
+          "submitted_at": "2026-12-15T12:21:26Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "serban300",
+          "submitted_at": "2026-12-15T14:14:21Z",
+          "state": "APPROVED"
         }
       ],
-      "comments": [],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-15T04:19:00Z"
+        }
+      ],
       "time_to_first_review_hours": 0.45555555555555555,
-      "time_to_merge_hours": null
+      "time_to_merge_hours": 31.795
     },
     {
       "number": 14292,
@@ -9340,16 +9401,28 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 14309,
+      "pr_title": "Remember the dispatch info of nested calls",
+      "reviewed_at": "2026-12-15T18:48:22Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14309"
+    },
+    {
       "pr_number": 14302,
       "pr_title": "Proxy and recovery hash call weight",
-      "reviewed_at": "2026-12-14T15:13:11Z",
+      "reviewed_at": "2026-12-15T18:48:18Z",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14302"
     },
     {
       "pr_number": 14311,
       "pr_title": "UMP signal fixes",
-      "reviewed_at": "2026-12-14T13:00:00Z",
+      "reviewed_at": "2026-12-15T06:34:59Z",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14311"
+    },
+    {
+      "pr_number": 14316,
+      "pr_title": "Bulletin Westend: regenerate runtime weights",
+      "reviewed_at": "2026-12-14T23:49:09Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14316"
     },
     {
       "pr_number": 14286,

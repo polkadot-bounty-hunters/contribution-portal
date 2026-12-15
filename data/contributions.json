@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T17:58:29.404Z",
+  "generated_at": "2026-12-15T22:22:23.570Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1644,
-    "total_prs": 1865,
-    "total_merged_prs": 1049,
-    "total_reviews": 2554
+    "total_commits": 1648,
+    "total_prs": 1866,
+    "total_merged_prs": 1052,
+    "total_reviews": 2556
   },
   "leaderboard": {
     "overall": [
@@ -14,11 +14,11 @@
         "name": "michalkucharczyk",
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 268,
+        "commits": 269,
         "prs": 212,
-        "merged_prs": 150,
+        "merged_prs": 151,
         "reviews": 257,
-        "score": 3599
+        "score": 3610
       },
       {
         "name": "pgherveou",
@@ -44,11 +44,11 @@
         "name": "franciscoaguirre",
         "github": "franciscoaguirre",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 89,
+        "commits": 90,
         "prs": 138,
-        "merged_prs": 84,
-        "reviews": 224,
-        "score": 2291
+        "merged_prs": 85,
+        "reviews": 226,
+        "score": 2308
       },
       {
         "name": "liamaharon",
@@ -114,11 +114,11 @@
         "name": "karolk91",
         "github": "karolk91",
         "cohort": "PBA 5 Singapore 2024",
-        "commits": 23,
+        "commits": 25,
         "prs": 37,
-        "merged_prs": 21,
+        "merged_prs": 22,
         "reviews": 105,
-        "score": 733
+        "score": 745
       },
       {
         "name": "rossbulat",
@@ -311,6 +311,16 @@
         "score": 113
       },
       {
+        "name": "P1sar",
+        "github": "P1sar",
+        "cohort": "PBA 6 Lucerne 2025",
+        "commits": 4,
+        "prs": 7,
+        "merged_prs": 1,
+        "reviews": 19,
+        "score": 106
+      },
+      {
         "name": "brunopgalvao",
         "github": "brunopgalvao",
         "cohort": "PBA 2 BA 2023",
@@ -338,16 +348,6 @@
         "prs": 8,
         "merged_prs": 4,
         "reviews": 5,
-        "score": 101
-      },
-      {
-        "name": "P1sar",
-        "github": "P1sar",
-        "cohort": "PBA 6 Lucerne 2025",
-        "commits": 4,
-        "prs": 6,
-        "merged_prs": 1,
-        "reviews": 19,
         "score": 101
       },
       {
@@ -517,11 +517,11 @@
           "name": "michalkucharczyk",
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 268,
+          "commits": 269,
           "prs": 212,
-          "merged_prs": 150,
+          "merged_prs": 151,
           "reviews": 257,
-          "score": 3599
+          "score": 3610
         },
         {
           "name": "ank4n",
@@ -537,11 +537,11 @@
           "name": "franciscoaguirre",
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 89,
+          "commits": 90,
           "prs": 138,
-          "merged_prs": 84,
-          "reviews": 224,
-          "score": 2291
+          "merged_prs": 85,
+          "reviews": 226,
+          "score": 2308
         },
         {
           "name": "jsidorenko",
@@ -3105,11 +3105,11 @@
           "name": "karolk91",
           "github": "karolk91",
           "cohort": "PBA 5 Singapore 2024",
-          "commits": 23,
+          "commits": 25,
           "prs": 37,
-          "merged_prs": 21,
+          "merged_prs": 22,
           "reviews": 105,
-          "score": 733
+          "score": 745
         },
         {
           "name": "Krayt78",
@@ -4348,10 +4348,10 @@
           "github": "P1sar",
           "cohort": "PBA 6 Lucerne 2025",
           "commits": 4,
-          "prs": 6,
+          "prs": 7,
           "merged_prs": 1,
           "reviews": 19,
-          "score": 101
+          "score": 106
         },
         {
           "name": "castillax",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 72.85252252252249,
+    "average_review_time_hours": 72.74574509551954,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5617,17 +5617,17 @@
       },
       {
         "reviewer": "bkchr",
-        "review_count": 725,
+        "review_count": 726,
         "approved_count": 419,
         "avg_time_to_review_hours": 44.80230722525806,
-        "approval_rate": 57.793103448275865
+        "approval_rate": 57.71349862258953
       },
       {
         "reviewer": "bkontur",
-        "review_count": 507,
-        "approved_count": 148,
-        "avg_time_to_review_hours": 18.92845299145299,
-        "approval_rate": 29.191321499013807
+        "review_count": 508,
+        "approved_count": 149,
+        "avg_time_to_review_hours": 18.71712121212121,
+        "approval_rate": 29.330708661417322
       },
       {
         "reviewer": "athei",
@@ -5658,18 +5658,18 @@
         "approval_rate": 37.56345177664975
       },
       {
+        "reviewer": "gui1117",
+        "review_count": 175,
+        "approved_count": 29,
+        "avg_time_to_review_hours": 184.39602430555556,
+        "approval_rate": 16.57142857142857
+      },
+      {
         "reviewer": "KiChjang",
         "review_count": 175,
         "approved_count": 33,
         "avg_time_to_review_hours": 57.156111111111116,
         "approval_rate": 18.857142857142858
-      },
-      {
-        "reviewer": "gui1117",
-        "review_count": 174,
-        "approved_count": 29,
-        "avg_time_to_review_hours": 184.39602430555556,
-        "approval_rate": 16.666666666666664
       },
       {
         "reviewer": "pgherveou",
@@ -5722,10 +5722,10 @@
       },
       {
         "reviewer": "franciscoaguirre",
-        "review_count": 117,
-        "approved_count": 75,
+        "review_count": 118,
+        "approved_count": 76,
         "avg_time_to_review_hours": 116.27931818181818,
-        "approval_rate": 64.1025641025641
+        "approval_rate": 64.40677966101694
       },
       {
         "reviewer": "Ank4n",
@@ -5745,9 +5745,9 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 81.05834727084144,
-        "pr_count": 857,
-        "merged_count": 673
+        "avg_review_time_hours": 80.8780190143578,
+        "pr_count": 859,
+        "merged_count": 676
       },
       {
         "repository": "paritytech/substrate",
@@ -5921,6 +5921,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "3526280d70d76359e0d899668001ced3f841733f",
+                    "message": "Proxy and recovery hash call weight (#14302)",
+                    "date": "2026-12-15T17:40:44Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/3526280d70d76359e0d899668001ced3f841733f"
+                  },
                   {
                     "sha": "19564ddfd4e7fd3aecc8463c0aacc9b0e2d2abd8",
                     "message": "Nested error on message queue was not being mapped (#14120)",
@@ -6365,9 +6371,39 @@
                         "reviewer": "serban300",
                         "submitted_at": "2026-12-14T15:13:43Z",
                         "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "franciscoaguirre",
+                        "submitted_at": "2026-12-15T03:57:23Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "franciscoaguirre",
+                        "submitted_at": "2026-12-15T03:57:35Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-15T12:29:07Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "franciscoaguirre",
+                        "submitted_at": "2026-12-15T13:38:44Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "franciscoaguirre",
+                        "submitted_at": "2026-12-15T13:49:32Z",
+                        "state": "COMMENTED"
                       }
                     ],
-                    "comments": [],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-15T04:02:53Z"
+                      }
+                    ],
                     "time_to_first_review_hours": 2.5766666666666667,
                     "time_to_merge_hours": null
                   },
@@ -6404,7 +6440,12 @@
                         "state": "APPROVED"
                       }
                     ],
-                    "comments": [],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-15T16:07:52Z"
+                      }
+                    ],
                     "time_to_first_review_hours": 0.03833333333333333,
                     "time_to_merge_hours": null
                   },
@@ -6424,6 +6465,11 @@
                         "reviewer": "joepetrowski",
                         "submitted_at": "2026-12-14T12:13:09Z",
                         "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "gui1117",
+                        "submitted_at": "2026-12-14T17:57:20Z",
+                        "state": "COMMENTED"
                       }
                     ],
                     "comments": [
@@ -6438,11 +6484,11 @@
                   {
                     "number": 14302,
                     "title": "Proxy and recovery hash call weight",
-                    "state": "OPEN",
+                    "state": "MERGED",
                     "created_at": "2026-12-14T11:00:33Z",
-                    "closed_at": null,
-                    "merged_at": null,
-                    "merged_by": null,
+                    "closed_at": "2026-12-15T18:48:15Z",
+                    "merged_at": "2026-12-15T18:48:15Z",
+                    "merged_by": "franciscoaguirre",
                     "author": "franciscoaguirre",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14302",
                     "ready_for_review_at": "2026-12-14T11:00:33Z",
@@ -6471,11 +6517,26 @@
                         "reviewer": "franciscoaguirre",
                         "submitted_at": "2026-12-14T15:13:10Z",
                         "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "serban300",
+                        "submitted_at": "2026-12-15T12:21:26Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "serban300",
+                        "submitted_at": "2026-12-15T14:14:21Z",
+                        "state": "APPROVED"
                       }
                     ],
-                    "comments": [],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-15T04:19:00Z"
+                      }
+                    ],
                     "time_to_first_review_hours": 0.45555555555555555,
-                    "time_to_merge_hours": null
+                    "time_to_merge_hours": 31.795
                   },
                   {
                     "number": 14292,
@@ -15261,16 +15322,28 @@
                 "issues": [],
                 "reviews": [
                   {
+                    "pr_number": 14309,
+                    "pr_title": "Remember the dispatch info of nested calls",
+                    "reviewed_at": "2026-12-15T18:48:22Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14309"
+                  },
+                  {
                     "pr_number": 14302,
                     "pr_title": "Proxy and recovery hash call weight",
-                    "reviewed_at": "2026-12-14T15:13:11Z",
+                    "reviewed_at": "2026-12-15T18:48:18Z",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14302"
                   },
                   {
                     "pr_number": 14311,
                     "pr_title": "UMP signal fixes",
-                    "reviewed_at": "2026-12-14T13:00:00Z",
+                    "reviewed_at": "2026-12-15T06:34:59Z",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14311"
+                  },
+                  {
+                    "pr_number": 14316,
+                    "pr_title": "Bulletin Westend: regenerate runtime weights",
+                    "reviewed_at": "2026-12-14T23:49:09Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14316"
                   },
                   {
                     "pr_number": 14286,
@@ -39742,6 +39815,12 @@
               "contributions": {
                 "commits": [
                   {
+                    "sha": "e87a62121e11eb6e4f93785c6f62f32423d67bfa",
+                    "message": "pvf: improve execute queue (#14304)",
+                    "date": "2026-12-15T07:42:38Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/e87a62121e11eb6e4f93785c6f62f32423d67bfa"
+                  },
+                  {
                     "sha": "fa78308f4e78e0583f439c493995577f704fa3a7",
                     "message": "consensus-common: take parachain head streams as arguments (#14107)",
                     "date": "2026-12-11T19:23:07Z",
@@ -40826,11 +40905,11 @@
                   {
                     "number": 14304,
                     "title": "pvf: improve execute queue",
-                    "state": "OPEN",
+                    "state": "MERGED",
                     "created_at": "2026-12-14T11:05:32Z",
-                    "closed_at": null,
-                    "merged_at": null,
-                    "merged_by": null,
+                    "closed_at": "2026-12-15T09:10:19Z",
+                    "merged_at": "2026-12-15T09:10:19Z",
+                    "merged_by": "michalkucharczyk",
                     "author": "michalkucharczyk",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14304",
                     "ready_for_review_at": "2026-12-14T11:05:32Z",
@@ -40857,7 +40936,7 @@
                       }
                     ],
                     "time_to_first_review_hours": 0.3372222222222222,
-                    "time_to_merge_hours": null
+                    "time_to_merge_hours": 22.079722222222223
                   },
                   {
                     "number": 14290,
@@ -49660,7 +49739,7 @@
                   {
                     "pr_number": 14305,
                     "pr_title": "BABE: Fix bug when best block weight is deleted while importing another block ",
-                    "reviewed_at": "2026-12-14T12:58:10Z",
+                    "reviewed_at": "2026-12-14T22:40:55Z",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14305"
                   },
                   {
@@ -153635,6 +153714,12 @@
               "contributions": {
                 "commits": [
                   {
+                    "sha": "fa713db568e35fb1f674d2256721ba42693ac41e",
+                    "message": "Bulletin Westend: regenerate runtime weights (#14316)",
+                    "date": "2026-12-14T22:25:30Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/fa713db568e35fb1f674d2256721ba42693ac41e"
+                  },
+                  {
                     "sha": "c1fffe5c5d4e81bd0611a2ef428f6a09f18b24e2",
                     "message": "bulletin chain pallets & westend runtime migration to SDK (#14232)",
                     "date": "2026-12-12T10:59:25Z",
@@ -153729,15 +153814,26 @@
                   {
                     "number": 14316,
                     "title": "Bulletin Westend: regenerate runtime weights",
-                    "state": "OPEN",
+                    "state": "MERGED",
                     "created_at": "2026-12-14T16:37:21Z",
-                    "closed_at": null,
-                    "merged_at": null,
-                    "merged_by": null,
+                    "closed_at": "2026-12-14T23:49:07Z",
+                    "merged_at": "2026-12-14T23:49:07Z",
+                    "merged_by": "karolk91",
                     "author": "karolk91",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14316",
-                    "ready_for_review_at": null,
-                    "reviews": [],
+                    "ready_for_review_at": "2026-12-14T16:37:21Z",
+                    "reviews": [
+                      {
+                        "reviewer": "bkontur",
+                        "submitted_at": "2026-12-14T21:36:11Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "franciscoaguirre",
+                        "submitted_at": "2026-12-14T21:58:15Z",
+                        "state": "APPROVED"
+                      }
+                    ],
                     "comments": [
                       {
                         "commenter": "karolk91",
@@ -153746,10 +153842,14 @@
                       {
                         "commenter": "github-actions[bot]",
                         "commented_at": "2026-12-14T16:39:51Z"
+                      },
+                      {
+                        "commenter": "github-actions[bot]",
+                        "commented_at": "2026-12-14T19:02:04Z"
                       }
                     ],
-                    "time_to_first_review_hours": null,
-                    "time_to_merge_hours": null
+                    "time_to_first_review_hours": 4.980555555555555,
+                    "time_to_merge_hours": 7.196111111111111
                   },
                   {
                     "number": 14232,
@@ -156001,6 +156101,12 @@
               "category": "polkadot",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "aff5913ecd5c0caff59175525b8afbd4740822ae",
+                    "message": "Bulletin Polkadot: switch to slot-based authoring (RelayParentOffset = 1) (#1408)",
+                    "date": "2026-12-15T00:13:42Z",
+                    "url": "https://github.com/polkadot-fellows/runtimes/commit/aff5913ecd5c0caff59175525b8afbd4740822ae"
+                  },
                   {
                     "sha": "2c025a03758f9cc8e9d095174c23910f3acc3428",
                     "message": "Bulletin: remove temporary storage-authorization migration (#1274)",
@@ -171835,6 +171941,28 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14324,
+                    "title": "statement-store limit subscribtions per connections for statements subscribe",
+                    "state": "OPEN",
+                    "created_at": "2026-12-15T12:53:25Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "P1sar",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14324",
+                    "ready_for_review_at": "2026-12-15T12:53:25Z",
+                    "reviews": [
+                      {
+                        "reviewer": "AndreiEres",
+                        "submitted_at": "2026-12-15T15:07:28Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [],
+                    "time_to_first_review_hours": 2.234166666666667,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 14228,
                     "title": "statement-store: read subscription initial set lazily and bound replay memory",

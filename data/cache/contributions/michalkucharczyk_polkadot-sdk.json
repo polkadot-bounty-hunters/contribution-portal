@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "e87a62121e11eb6e4f93785c6f62f32423d67bfa",
+      "message": "pvf: improve execute queue (#14304)",
+      "date": "2026-12-15T07:42:38Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/e87a62121e11eb6e4f93785c6f62f32423d67bfa"
+    },
+    {
       "sha": "fa78308f4e78e0583f439c493995577f704fa3a7",
       "message": "consensus-common: take parachain head streams as arguments (#14107)",
       "date": "2026-12-11T19:23:07Z",
@@ -1085,11 +1091,11 @@
     {
       "number": 14304,
       "title": "pvf: improve execute queue",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-14T11:05:32Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merged_by": null,
+      "closed_at": "2026-12-15T09:10:19Z",
+      "merged_at": "2026-12-15T09:10:19Z",
+      "merged_by": "michalkucharczyk",
       "author": "michalkucharczyk",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14304",
       "ready_for_review_at": "2026-12-14T11:05:32Z",
@@ -1116,7 +1122,7 @@
         }
       ],
       "time_to_first_review_hours": 0.3372222222222222,
-      "time_to_merge_hours": null
+      "time_to_merge_hours": 22.079722222222223
     },
     {
       "number": 14290,
@@ -9919,7 +9925,7 @@
     {
       "pr_number": 14305,
       "pr_title": "BABE: Fix bug when best block weight is deleted while importing another block ",
-      "reviewed_at": "2026-12-14T12:58:10Z",
+      "reviewed_at": "2026-12-14T22:40:55Z",
       "url": "https://github.com/paritytech/polkadot-sdk/pull/14305"
     },
     {

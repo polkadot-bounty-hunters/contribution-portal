@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "aff5913ecd5c0caff59175525b8afbd4740822ae",
+      "message": "Bulletin Polkadot: switch to slot-based authoring (RelayParentOffset = 1) (#1408)",
+      "date": "2026-12-15T00:13:42Z",
+      "url": "https://github.com/polkadot-fellows/runtimes/commit/aff5913ecd5c0caff59175525b8afbd4740822ae"
+    },
+    {
       "sha": "2c025a03758f9cc8e9d095174c23910f3acc3428",
       "message": "Bulletin: remove temporary storage-authorization migration (#1274)",
       "date": "2026-09-03T11:36:25Z",

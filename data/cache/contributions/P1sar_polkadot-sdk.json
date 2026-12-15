@@ -27,6 +27,28 @@
   ],
   "prs": [
     {
+      "number": 14324,
+      "title": "statement-store limit subscribtions per connections for statements subscribe",
+      "state": "OPEN",
+      "created_at": "2026-12-15T12:53:25Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "P1sar",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14324",
+      "ready_for_review_at": "2026-12-15T12:53:25Z",
+      "reviews": [
+        {
+          "reviewer": "AndreiEres",
+          "submitted_at": "2026-12-15T15:07:28Z",
+          "state": "APPROVED"
+        }
+      ],
+      "comments": [],
+      "time_to_first_review_hours": 2.234166666666667,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14228,
       "title": "statement-store: read subscription initial set lazily and bound replay memory",
       "state": "OPEN",
