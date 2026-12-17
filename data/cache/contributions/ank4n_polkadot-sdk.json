@@ -7931,6 +7931,12 @@
   "issues": [],
   "reviews": [
     {
+      "pr_number": 14338,
+      "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",
+      "reviewed_at": "2026-12-16T23:18:15Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14338"
+    },
+    {
       "pr_number": 13722,
       "pr_title": "EPMB: determine the signed base deposit at registration",
       "reviewed_at": "2026-11-05T08:21:55Z",

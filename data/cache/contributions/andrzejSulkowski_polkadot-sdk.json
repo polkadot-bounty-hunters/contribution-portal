@@ -9,6 +9,47 @@
   ],
   "prs": [
     {
+      "number": 14346,
+      "title": "individuality: SDK file headers and Apache-2.0 license",
+      "state": "OPEN",
+      "created_at": "2026-12-16T17:21:34Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "andrzejSulkowski",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14346",
+      "ready_for_review_at": null,
+      "reviews": [],
+      "comments": [],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
+      "number": 14345,
+      "title": "Move the Individuality pallets and indiv-support into the SDK",
+      "state": "OPEN",
+      "created_at": "2026-12-16T16:10:59Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "andrzejSulkowski",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14345",
+      "ready_for_review_at": null,
+      "reviews": [],
+      "comments": [
+        {
+          "commenter": "socket-security[bot]",
+          "commented_at": "2026-12-16T16:12:01Z"
+        },
+        {
+          "commenter": "andrzejSulkowski",
+          "commented_at": "2026-12-16T17:49:22Z"
+        }
+      ],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 12895,
       "title": "Pgas: fix `charge_pgas` benchmark",
       "state": "OPEN",

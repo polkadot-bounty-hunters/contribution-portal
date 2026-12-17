@@ -1,6 +1,18 @@
 {
   "commits": [
     {
+      "sha": "540208fe84ab1736f6a5dfdf54502f35b3a4daff",
+      "message": "Remember the dispatch info and encoding of nested calls (#14309)",
+      "date": "2026-12-16T21:20:42Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/540208fe84ab1736f6a5dfdf54502f35b3a4daff"
+    },
+    {
+      "sha": "6b9cd0ec83bbbb9b9890845b0718c7d3fd581177",
+      "message": "Increase ranges in benchmarks (#14308)",
+      "date": "2026-12-16T14:22:36Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/6b9cd0ec83bbbb9b9890845b0718c7d3fd581177"
+    },
+    {
       "sha": "3526280d70d76359e0d899668001ced3f841733f",
       "message": "Proxy and recovery hash call weight (#14302)",
       "date": "2026-12-15T17:40:44Z",
@@ -9400,6 +9412,12 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14338,
+      "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",
+      "reviewed_at": "2026-12-16T23:18:15Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14338"
+    },
     {
       "pr_number": 14309,
       "pr_title": "Remember the dispatch info of nested calls",

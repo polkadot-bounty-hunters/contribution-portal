@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T12:58:24.321Z",
+  "generated_at": "2026-12-17T09:18:21.677Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1648,
-    "total_prs": 1866,
-    "total_merged_prs": 1052,
-    "total_reviews": 2556
+    "total_commits": 1651,
+    "total_prs": 1869,
+    "total_merged_prs": 1053,
+    "total_reviews": 2560
   },
   "leaderboard": {
     "overall": [
@@ -15,10 +15,10 @@
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 269,
-        "prs": 212,
+        "prs": 213,
         "merged_prs": 151,
-        "reviews": 257,
-        "score": 3610
+        "reviews": 259,
+        "score": 3621
       },
       {
         "name": "pgherveou",
@@ -37,18 +37,18 @@
         "commits": 112,
         "prs": 157,
         "merged_prs": 80,
-        "reviews": 249,
-        "score": 2444
+        "reviews": 250,
+        "score": 2447
       },
       {
         "name": "franciscoaguirre",
         "github": "franciscoaguirre",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 90,
+        "commits": 92,
         "prs": 138,
         "merged_prs": 85,
-        "reviews": 226,
-        "score": 2308
+        "reviews": 227,
+        "score": 2313
       },
       {
         "name": "liamaharon",
@@ -301,6 +301,16 @@
         "score": 127
       },
       {
+        "name": "P1sar",
+        "github": "P1sar",
+        "cohort": "PBA 6 Lucerne 2025",
+        "commits": 5,
+        "prs": 7,
+        "merged_prs": 2,
+        "reviews": 19,
+        "score": 117
+      },
+      {
         "name": "chungquantin",
         "github": "chungquantin",
         "cohort": "PBA 5 Singapore 2024",
@@ -309,16 +319,6 @@
         "merged_prs": 5,
         "reviews": 6,
         "score": 113
-      },
-      {
-        "name": "P1sar",
-        "github": "P1sar",
-        "cohort": "PBA 6 Lucerne 2025",
-        "commits": 4,
-        "prs": 7,
-        "merged_prs": 1,
-        "reviews": 19,
-        "score": 106
       },
       {
         "name": "brunopgalvao",
@@ -411,6 +411,16 @@
         "score": 84
       },
       {
+        "name": "andrzejSulkowski",
+        "github": "andrzejSulkowski",
+        "cohort": "PBA 6 Lucerne 2025",
+        "commits": 2,
+        "prs": 10,
+        "merged_prs": 2,
+        "reviews": 2,
+        "score": 78
+      },
+      {
         "name": "mittal-parth",
         "github": "mittal-parth",
         "cohort": "PBA 5 Singapore 2024",
@@ -429,16 +439,6 @@
         "merged_prs": 3,
         "reviews": 6,
         "score": 73
-      },
-      {
-        "name": "andrzejSulkowski",
-        "github": "andrzejSulkowski",
-        "cohort": "PBA 6 Lucerne 2025",
-        "commits": 2,
-        "prs": 8,
-        "merged_prs": 2,
-        "reviews": 2,
-        "score": 68
       },
       {
         "name": "JuaniRios",
@@ -518,10 +518,10 @@
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 269,
-          "prs": 212,
+          "prs": 213,
           "merged_prs": 151,
-          "reviews": 257,
-          "score": 3610
+          "reviews": 259,
+          "score": 3621
         },
         {
           "name": "ank4n",
@@ -530,18 +530,18 @@
           "commits": 112,
           "prs": 157,
           "merged_prs": 80,
-          "reviews": 249,
-          "score": 2444
+          "reviews": 250,
+          "score": 2447
         },
         {
           "name": "franciscoaguirre",
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 90,
+          "commits": 92,
           "prs": 138,
           "merged_prs": 85,
-          "reviews": 226,
-          "score": 2308
+          "reviews": 227,
+          "score": 2313
         },
         {
           "name": "jsidorenko",
@@ -4347,11 +4347,11 @@
           "name": "P1sar",
           "github": "P1sar",
           "cohort": "PBA 6 Lucerne 2025",
-          "commits": 4,
+          "commits": 5,
           "prs": 7,
-          "merged_prs": 1,
+          "merged_prs": 2,
           "reviews": 19,
-          "score": 106
+          "score": 117
         },
         {
           "name": "castillax",
@@ -4368,10 +4368,10 @@
           "github": "andrzejSulkowski",
           "cohort": "PBA 6 Lucerne 2025",
           "commits": 2,
-          "prs": 8,
+          "prs": 10,
           "merged_prs": 2,
           "reviews": 2,
-          "score": 68
+          "score": 78
         },
         {
           "name": "charlesHetterich",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 72.74574509551954,
+    "average_review_time_hours": 72.69025680534152,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5617,10 +5617,10 @@
       },
       {
         "reviewer": "bkchr",
-        "review_count": 726,
-        "approved_count": 419,
-        "avg_time_to_review_hours": 44.80230722525806,
-        "approval_rate": 57.71349862258953
+        "review_count": 727,
+        "approved_count": 420,
+        "avg_time_to_review_hours": 44.562740036231894,
+        "approval_rate": 57.77166437414031
       },
       {
         "reviewer": "bkontur",
@@ -5745,9 +5745,9 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 80.8780190143578,
-        "pr_count": 859,
-        "merged_count": 676
+        "avg_review_time_hours": 80.78481427648582,
+        "pr_count": 860,
+        "merged_count": 677
       },
       {
         "repository": "paritytech/substrate",
@@ -5921,6 +5921,18 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "540208fe84ab1736f6a5dfdf54502f35b3a4daff",
+                    "message": "Remember the dispatch info and encoding of nested calls (#14309)",
+                    "date": "2026-12-16T21:20:42Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/540208fe84ab1736f6a5dfdf54502f35b3a4daff"
+                  },
+                  {
+                    "sha": "6b9cd0ec83bbbb9b9890845b0718c7d3fd581177",
+                    "message": "Increase ranges in benchmarks (#14308)",
+                    "date": "2026-12-16T14:22:36Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/6b9cd0ec83bbbb9b9890845b0718c7d3fd581177"
+                  },
                   {
                     "sha": "3526280d70d76359e0d899668001ced3f841733f",
                     "message": "Proxy and recovery hash call weight (#14302)",
@@ -15321,6 +15333,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14338,
+                    "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",
+                    "reviewed_at": "2026-12-16T23:18:15Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14338"
+                  },
                   {
                     "pr_number": 14309,
                     "pr_title": "Remember the dispatch info of nested calls",
@@ -28281,6 +28299,12 @@
                 "issues": [],
                 "reviews": [
                   {
+                    "pr_number": 14338,
+                    "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",
+                    "reviewed_at": "2026-12-16T23:18:15Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14338"
+                  },
+                  {
                     "pr_number": 13722,
                     "pr_title": "EPMB: determine the signed base deposit at registration",
                     "reviewed_at": "2026-11-05T08:21:55Z",
@@ -40903,6 +40927,57 @@
                 ],
                 "prs": [
                   {
+                    "number": 14343,
+                    "title": "trie cache improvements",
+                    "state": "OPEN",
+                    "created_at": "2026-12-16T14:13:27Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "michalkucharczyk",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14343",
+                    "ready_for_review_at": "2026-12-16T14:13:27Z",
+                    "reviews": [
+                      {
+                        "reviewer": "bkchr",
+                        "submitted_at": "2026-12-16T14:56:46Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "michalkucharczyk",
+                        "submitted_at": "2026-12-16T16:32:13Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "michalkucharczyk",
+                        "submitted_at": "2026-12-16T17:14:36Z",
+                        "state": "COMMENTED"
+                      },
+                      {
+                        "reviewer": "lexnv",
+                        "submitted_at": "2026-12-16T18:09:25Z",
+                        "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "lrubasze",
+                        "submitted_at": "2026-12-16T18:41:36Z",
+                        "state": "APPROVED"
+                      }
+                    ],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-16T17:19:52Z"
+                      },
+                      {
+                        "commenter": "michalkucharczyk",
+                        "commented_at": "2026-12-16T17:36:17Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": 0.7219444444444445,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 14304,
                     "title": "pvf: improve execute queue",
                     "state": "MERGED",
@@ -49736,6 +49811,18 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14343,
+                    "pr_title": "trie cache improvements",
+                    "reviewed_at": "2026-12-17T07:56:51Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14343"
+                  },
+                  {
+                    "pr_number": 14348,
+                    "pr_title": "Grandpa: Update to the latest release",
+                    "reviewed_at": "2026-12-16T20:50:38Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14348"
+                  },
                   {
                     "pr_number": 14305,
                     "pr_title": "BABE: Fix bug when best block weight is deleted while importing another block ",
@@ -167587,6 +167674,47 @@
                 ],
                 "prs": [
                   {
+                    "number": 14346,
+                    "title": "individuality: SDK file headers and Apache-2.0 license",
+                    "state": "OPEN",
+                    "created_at": "2026-12-16T17:21:34Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "andrzejSulkowski",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14346",
+                    "ready_for_review_at": null,
+                    "reviews": [],
+                    "comments": [],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14345,
+                    "title": "Move the Individuality pallets and indiv-support into the SDK",
+                    "state": "OPEN",
+                    "created_at": "2026-12-16T16:10:59Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "andrzejSulkowski",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14345",
+                    "ready_for_review_at": null,
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "socket-security[bot]",
+                        "commented_at": "2026-12-16T16:12:01Z"
+                      },
+                      {
+                        "commenter": "andrzejSulkowski",
+                        "commented_at": "2026-12-16T17:49:22Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 12895,
                     "title": "Pgas: fix `charge_pgas` benchmark",
                     "state": "OPEN",
@@ -171916,6 +172044,12 @@
               "contributions": {
                 "commits": [
                   {
+                    "sha": "872fb1a7f1db171294dae2f97f21375d9aa49f8c",
+                    "message": "statement-store limit subscribtions per connections for statements subscribe (#14324)",
+                    "date": "2026-12-16T08:01:40Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/872fb1a7f1db171294dae2f97f21375d9aa49f8c"
+                  },
+                  {
                     "sha": "bccc8959101de39cfacec813443facf0e0732580",
                     "message": "Statement-store: remove unused public method `StatementHandler::propagate_statement` (#12874)",
                     "date": "2026-08-13T12:53:15Z",
@@ -171944,11 +172078,11 @@
                   {
                     "number": 14324,
                     "title": "statement-store limit subscribtions per connections for statements subscribe",
-                    "state": "OPEN",
+                    "state": "MERGED",
                     "created_at": "2026-12-15T12:53:25Z",
-                    "closed_at": null,
-                    "merged_at": null,
-                    "merged_by": null,
+                    "closed_at": "2026-12-16T09:12:06Z",
+                    "merged_at": "2026-12-16T09:12:06Z",
+                    "merged_by": "AndreiEres",
                     "author": "P1sar",
                     "url": "https://github.com/paritytech/polkadot-sdk/pull/14324",
                     "ready_for_review_at": "2026-12-15T12:53:25Z",
@@ -171957,11 +172091,16 @@
                         "reviewer": "AndreiEres",
                         "submitted_at": "2026-12-15T15:07:28Z",
                         "state": "APPROVED"
+                      },
+                      {
+                        "reviewer": "playX18",
+                        "submitted_at": "2026-12-16T01:12:18Z",
+                        "state": "APPROVED"
                       }
                     ],
                     "comments": [],
                     "time_to_first_review_hours": 2.234166666666667,
-                    "time_to_merge_hours": null
+                    "time_to_merge_hours": 20.31138888888889
                   },
                   {
                     "number": 14228,

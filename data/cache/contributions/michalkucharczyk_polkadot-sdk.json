@@ -1089,6 +1089,57 @@
   ],
   "prs": [
     {
+      "number": 14343,
+      "title": "trie cache improvements",
+      "state": "OPEN",
+      "created_at": "2026-12-16T14:13:27Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "michalkucharczyk",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14343",
+      "ready_for_review_at": "2026-12-16T14:13:27Z",
+      "reviews": [
+        {
+          "reviewer": "bkchr",
+          "submitted_at": "2026-12-16T14:56:46Z",
+          "state": "APPROVED"
+        },
+        {
+          "reviewer": "michalkucharczyk",
+          "submitted_at": "2026-12-16T16:32:13Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "michalkucharczyk",
+          "submitted_at": "2026-12-16T17:14:36Z",
+          "state": "COMMENTED"
+        },
+        {
+          "reviewer": "lexnv",
+          "submitted_at": "2026-12-16T18:09:25Z",
+          "state": "APPROVED"
+        },
+        {
+          "reviewer": "lrubasze",
+          "submitted_at": "2026-12-16T18:41:36Z",
+          "state": "APPROVED"
+        }
+      ],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-16T17:19:52Z"
+        },
+        {
+          "commenter": "michalkucharczyk",
+          "commented_at": "2026-12-16T17:36:17Z"
+        }
+      ],
+      "time_to_first_review_hours": 0.7219444444444445,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14304,
       "title": "pvf: improve execute queue",
       "state": "MERGED",
@@ -9922,6 +9973,18 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14343,
+      "pr_title": "trie cache improvements",
+      "reviewed_at": "2026-12-17T07:56:51Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14343"
+    },
+    {
+      "pr_number": 14348,
+      "pr_title": "Grandpa: Update to the latest release",
+      "reviewed_at": "2026-12-16T20:50:38Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14348"
+    },
     {
       "pr_number": 14305,
       "pr_title": "BABE: Fix bug when best block weight is deleted while importing another block ",
