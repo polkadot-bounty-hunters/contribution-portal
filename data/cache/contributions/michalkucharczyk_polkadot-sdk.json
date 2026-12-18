@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "2a25ce282ddbca7865ab22f9a38dd61e9f0b7fd6",
+      "message": "trie cache improvements (#14343)",
+      "date": "2026-12-17T08:50:03Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/2a25ce282ddbca7865ab22f9a38dd61e9f0b7fd6"
+    },
+    {
       "sha": "e87a62121e11eb6e4f93785c6f62f32423d67bfa",
       "message": "pvf: improve execute queue (#14304)",
       "date": "2026-12-15T07:42:38Z",

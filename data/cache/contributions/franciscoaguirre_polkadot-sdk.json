@@ -1,6 +1,12 @@
 {
   "commits": [
     {
+      "sha": "15f42dffb5f018948c11fca1a48e56a2135470bf",
+      "message": "Account for extrinsic length in CheckWeight (#14307)",
+      "date": "2026-12-17T17:26:54Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/commit/15f42dffb5f018948c11fca1a48e56a2135470bf"
+    },
+    {
       "sha": "540208fe84ab1736f6a5dfdf54502f35b3a4daff",
       "message": "Remember the dispatch info and encoding of nested calls (#14309)",
       "date": "2026-12-16T21:20:42Z",
@@ -9412,6 +9418,12 @@
   ],
   "issues": [],
   "reviews": [
+    {
+      "pr_number": 14356,
+      "pr_title": "Deduplicate the test extensions weight",
+      "reviewed_at": "2026-12-17T14:53:48Z",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14356"
+    },
     {
       "pr_number": 14338,
       "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",

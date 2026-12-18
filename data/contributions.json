@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T09:18:21.677Z",
+  "generated_at": "2026-12-18T08:54:38.332Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1651,
+    "total_commits": 1653,
     "total_prs": 1869,
     "total_merged_prs": 1053,
-    "total_reviews": 2560
+    "total_reviews": 2561
   },
   "leaderboard": {
     "overall": [
@@ -14,11 +14,11 @@
         "name": "michalkucharczyk",
         "github": "michalkucharczyk",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 269,
+        "commits": 270,
         "prs": 213,
         "merged_prs": 151,
         "reviews": 259,
-        "score": 3621
+        "score": 3622
       },
       {
         "name": "pgherveou",
@@ -44,11 +44,11 @@
         "name": "franciscoaguirre",
         "github": "franciscoaguirre",
         "cohort": "PBA 1 Cambridge 2022",
-        "commits": 92,
+        "commits": 93,
         "prs": 138,
         "merged_prs": 85,
-        "reviews": 227,
-        "score": 2313
+        "reviews": 228,
+        "score": 2317
       },
       {
         "name": "liamaharon",
@@ -517,11 +517,11 @@
           "name": "michalkucharczyk",
           "github": "michalkucharczyk",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 269,
+          "commits": 270,
           "prs": 213,
           "merged_prs": 151,
           "reviews": 259,
-          "score": 3621
+          "score": 3622
         },
         {
           "name": "ank4n",
@@ -537,11 +537,11 @@
           "name": "franciscoaguirre",
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
-          "commits": 92,
+          "commits": 93,
           "prs": 138,
           "merged_prs": 85,
-          "reviews": 227,
-          "score": 2313
+          "reviews": 228,
+          "score": 2317
         },
         {
           "name": "jsidorenko",
@@ -5921,6 +5921,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "15f42dffb5f018948c11fca1a48e56a2135470bf",
+                    "message": "Account for extrinsic length in CheckWeight (#14307)",
+                    "date": "2026-12-17T17:26:54Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/15f42dffb5f018948c11fca1a48e56a2135470bf"
+                  },
                   {
                     "sha": "540208fe84ab1736f6a5dfdf54502f35b3a4daff",
                     "message": "Remember the dispatch info and encoding of nested calls (#14309)",
@@ -15333,6 +15339,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14356,
+                    "pr_title": "Deduplicate the test extensions weight",
+                    "reviewed_at": "2026-12-17T14:53:48Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14356"
+                  },
                   {
                     "pr_number": 14338,
                     "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",
@@ -39838,6 +39850,12 @@
               "category": "sdk",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "2a25ce282ddbca7865ab22f9a38dd61e9f0b7fd6",
+                    "message": "trie cache improvements (#14343)",
+                    "date": "2026-12-17T08:50:03Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/commit/2a25ce282ddbca7865ab22f9a38dd61e9f0b7fd6"
+                  },
                   {
                     "sha": "e87a62121e11eb6e4f93785c6f62f32423d67bfa",
                     "message": "pvf: improve execute queue (#14304)",
