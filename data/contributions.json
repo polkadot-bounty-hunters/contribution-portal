@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T08:54:38.332Z",
+  "generated_at": "2026-12-19T08:35:42.187Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
-    "total_commits": 1653,
-    "total_prs": 1869,
+    "total_commits": 1654,
+    "total_prs": 1874,
     "total_merged_prs": 1053,
-    "total_reviews": 2561
+    "total_reviews": 2562
   },
   "leaderboard": {
     "overall": [
@@ -37,18 +37,18 @@
         "commits": 112,
         "prs": 157,
         "merged_prs": 80,
-        "reviews": 250,
-        "score": 2447
+        "reviews": 251,
+        "score": 2450
       },
       {
         "name": "franciscoaguirre",
         "github": "franciscoaguirre",
         "cohort": "PBA 1 Cambridge 2022",
         "commits": 93,
-        "prs": 138,
+        "prs": 139,
         "merged_prs": 85,
         "reviews": 228,
-        "score": 2317
+        "score": 2322
       },
       {
         "name": "liamaharon",
@@ -351,6 +351,16 @@
         "score": 101
       },
       {
+        "name": "andrzejSulkowski",
+        "github": "andrzejSulkowski",
+        "cohort": "PBA 6 Lucerne 2025",
+        "commits": 3,
+        "prs": 14,
+        "merged_prs": 2,
+        "reviews": 2,
+        "score": 99
+      },
+      {
         "name": "Aideepakchaudhary",
         "github": "Aideepakchaudhary",
         "cohort": "PBA 5 Singapore 2024",
@@ -409,16 +419,6 @@
         "merged_prs": 5,
         "reviews": 2,
         "score": 84
-      },
-      {
-        "name": "andrzejSulkowski",
-        "github": "andrzejSulkowski",
-        "cohort": "PBA 6 Lucerne 2025",
-        "commits": 2,
-        "prs": 10,
-        "merged_prs": 2,
-        "reviews": 2,
-        "score": 78
       },
       {
         "name": "mittal-parth",
@@ -530,18 +530,18 @@
           "commits": 112,
           "prs": 157,
           "merged_prs": 80,
-          "reviews": 250,
-          "score": 2447
+          "reviews": 251,
+          "score": 2450
         },
         {
           "name": "franciscoaguirre",
           "github": "franciscoaguirre",
           "cohort": "PBA 1 Cambridge 2022",
           "commits": 93,
-          "prs": 138,
+          "prs": 139,
           "merged_prs": 85,
           "reviews": 228,
-          "score": 2317
+          "score": 2322
         },
         {
           "name": "jsidorenko",
@@ -4354,6 +4354,16 @@
           "score": 117
         },
         {
+          "name": "andrzejSulkowski",
+          "github": "andrzejSulkowski",
+          "cohort": "PBA 6 Lucerne 2025",
+          "commits": 3,
+          "prs": 14,
+          "merged_prs": 2,
+          "reviews": 2,
+          "score": 99
+        },
+        {
           "name": "castillax",
           "github": "castillax",
           "cohort": "PBA 6 Lucerne 2025",
@@ -4362,16 +4372,6 @@
           "merged_prs": 3,
           "reviews": 9,
           "score": 90
-        },
-        {
-          "name": "andrzejSulkowski",
-          "github": "andrzejSulkowski",
-          "cohort": "PBA 6 Lucerne 2025",
-          "commits": 2,
-          "prs": 10,
-          "merged_prs": 2,
-          "reviews": 2,
-          "score": 78
         },
         {
           "name": "charlesHetterich",
@@ -5599,7 +5599,7 @@
     }
   },
   "pr_review_metrics": {
-    "average_review_time_hours": 72.69025680534152,
+    "average_review_time_hours": 72.5419277905884,
     "top_reviewers": [
       {
         "reviewer": "kianenigma",
@@ -5659,10 +5659,10 @@
       },
       {
         "reviewer": "gui1117",
-        "review_count": 175,
+        "review_count": 178,
         "approved_count": 29,
-        "avg_time_to_review_hours": 184.39602430555556,
-        "approval_rate": 16.57142857142857
+        "avg_time_to_review_hours": 156.6016374269006,
+        "approval_rate": 16.292134831460675
       },
       {
         "reviewer": "KiChjang",
@@ -5745,8 +5745,8 @@
     "repositories_by_review_time": [
       {
         "repository": "paritytech/polkadot-sdk",
-        "avg_review_time_hours": 80.78481427648582,
-        "pr_count": 860,
+        "avg_review_time_hours": 80.53306488991892,
+        "pr_count": 863,
         "merged_count": 677
       },
       {
@@ -6373,6 +6373,27 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14380,
+                    "title": "Make the top-level call of the SDK runtimes a CachedCall",
+                    "state": "OPEN",
+                    "created_at": "2026-12-19T00:11:40Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "franciscoaguirre",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14380",
+                    "ready_for_review_at": "2026-12-19T00:11:40Z",
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-19T00:24:49Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 14309,
                     "title": "Remember the dispatch info of nested calls",
@@ -28310,6 +28331,12 @@
                 ],
                 "issues": [],
                 "reviews": [
+                  {
+                    "pr_number": 14367,
+                    "pr_title": "EPMB: check the voter count of a submitted page",
+                    "reviewed_at": "2026-12-18T13:13:41Z",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14367"
+                  },
                   {
                     "pr_number": 14338,
                     "pr_title": " staking-async: candidate unbonding duration and active era slashes on withdraw",
@@ -167692,6 +167719,112 @@
                 ],
                 "prs": [
                   {
+                    "number": 14376,
+                    "title": "Individuality: CI with all features and check the Coinage proof cache",
+                    "state": "OPEN",
+                    "created_at": "2026-12-18T16:28:57Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "andrzejSulkowski",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14376",
+                    "ready_for_review_at": "2026-12-18T16:28:57Z",
+                    "reviews": [
+                      {
+                        "reviewer": "gui1117",
+                        "submitted_at": "2026-12-18T23:59:38Z",
+                        "state": "COMMENTED"
+                      }
+                    ],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-18T17:18:18Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": 7.511388888888889,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14374,
+                    "title": "individuality: build the crates against polkadot-sdk master",
+                    "state": "OPEN",
+                    "created_at": "2026-12-18T15:40:43Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "andrzejSulkowski",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14374",
+                    "ready_for_review_at": "2026-12-18T15:40:43Z",
+                    "reviews": [
+                      {
+                        "reviewer": "gui1117",
+                        "submitted_at": "2026-12-18T23:19:05Z",
+                        "state": "COMMENTED"
+                      }
+                    ],
+                    "comments": [
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-18T17:18:22Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": 7.639444444444444,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14372,
+                    "title": "individuality: add the pallets to kitchensink and move the Coinage proof cache",
+                    "state": "OPEN",
+                    "created_at": "2026-12-18T13:57:50Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "andrzejSulkowski",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14372",
+                    "ready_for_review_at": "2026-12-18T13:57:50Z",
+                    "reviews": [
+                      {
+                        "reviewer": "gui1117",
+                        "submitted_at": "2026-12-18T23:54:28Z",
+                        "state": "COMMENTED"
+                      }
+                    ],
+                    "comments": [
+                      {
+                        "commenter": "andrzejSulkowski",
+                        "commented_at": "2026-12-18T14:00:19Z"
+                      },
+                      {
+                        "commenter": "paritytech-workflow-stopper[bot]",
+                        "commented_at": "2026-12-19T05:27:02Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": 9.943888888888889,
+                    "time_to_merge_hours": null
+                  },
+                  {
+                    "number": 14371,
+                    "title": "individuality: add the pallets to kitchensink and move the Coinage proof cache",
+                    "state": "CLOSED",
+                    "created_at": "2026-12-18T13:56:12Z",
+                    "closed_at": "2026-12-18T13:58:02Z",
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "andrzejSulkowski",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14371",
+                    "ready_for_review_at": null,
+                    "reviews": [],
+                    "comments": [
+                      {
+                        "commenter": "socket-security[bot]",
+                        "commented_at": "2026-12-18T13:56:51Z"
+                      }
+                    ],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
+                  {
                     "number": 14346,
                     "title": "individuality: SDK file headers and Apache-2.0 license",
                     "state": "OPEN",
@@ -167877,6 +168010,12 @@
               "category": "polkadot",
               "contributions": {
                 "commits": [
+                  {
+                    "sha": "f0247ab244d1f17ca67b6e5dc93a2aca55fe323a",
+                    "message": "R2 - Individuality (#1306)",
+                    "date": "2026-12-18T10:28:42Z",
+                    "url": "https://github.com/polkadot-fellows/runtimes/commit/f0247ab244d1f17ca67b6e5dc93a2aca55fe323a"
+                  },
                   {
                     "sha": "c83022e3c4632430db3632fb7a2b480718f9eddf",
                     "message": "People Polkadot: Remove single-use Asset Hub subscription whitelist (#1292)",

@@ -453,6 +453,27 @@
   ],
   "prs": [
     {
+      "number": 14380,
+      "title": "Make the top-level call of the SDK runtimes a CachedCall",
+      "state": "OPEN",
+      "created_at": "2026-12-19T00:11:40Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "franciscoaguirre",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14380",
+      "ready_for_review_at": "2026-12-19T00:11:40Z",
+      "reviews": [],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-19T00:24:49Z"
+        }
+      ],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14309,
       "title": "Remember the dispatch info of nested calls",
       "state": "OPEN",

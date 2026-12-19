@@ -9,6 +9,112 @@
   ],
   "prs": [
     {
+      "number": 14376,
+      "title": "Individuality: CI with all features and check the Coinage proof cache",
+      "state": "OPEN",
+      "created_at": "2026-12-18T16:28:57Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "andrzejSulkowski",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14376",
+      "ready_for_review_at": "2026-12-18T16:28:57Z",
+      "reviews": [
+        {
+          "reviewer": "gui1117",
+          "submitted_at": "2026-12-18T23:59:38Z",
+          "state": "COMMENTED"
+        }
+      ],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-18T17:18:18Z"
+        }
+      ],
+      "time_to_first_review_hours": 7.511388888888889,
+      "time_to_merge_hours": null
+    },
+    {
+      "number": 14374,
+      "title": "individuality: build the crates against polkadot-sdk master",
+      "state": "OPEN",
+      "created_at": "2026-12-18T15:40:43Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "andrzejSulkowski",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14374",
+      "ready_for_review_at": "2026-12-18T15:40:43Z",
+      "reviews": [
+        {
+          "reviewer": "gui1117",
+          "submitted_at": "2026-12-18T23:19:05Z",
+          "state": "COMMENTED"
+        }
+      ],
+      "comments": [
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-18T17:18:22Z"
+        }
+      ],
+      "time_to_first_review_hours": 7.639444444444444,
+      "time_to_merge_hours": null
+    },
+    {
+      "number": 14372,
+      "title": "individuality: add the pallets to kitchensink and move the Coinage proof cache",
+      "state": "OPEN",
+      "created_at": "2026-12-18T13:57:50Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merged_by": null,
+      "author": "andrzejSulkowski",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14372",
+      "ready_for_review_at": "2026-12-18T13:57:50Z",
+      "reviews": [
+        {
+          "reviewer": "gui1117",
+          "submitted_at": "2026-12-18T23:54:28Z",
+          "state": "COMMENTED"
+        }
+      ],
+      "comments": [
+        {
+          "commenter": "andrzejSulkowski",
+          "commented_at": "2026-12-18T14:00:19Z"
+        },
+        {
+          "commenter": "paritytech-workflow-stopper[bot]",
+          "commented_at": "2026-12-19T05:27:02Z"
+        }
+      ],
+      "time_to_first_review_hours": 9.943888888888889,
+      "time_to_merge_hours": null
+    },
+    {
+      "number": 14371,
+      "title": "individuality: add the pallets to kitchensink and move the Coinage proof cache",
+      "state": "CLOSED",
+      "created_at": "2026-12-18T13:56:12Z",
+      "closed_at": "2026-12-18T13:58:02Z",
+      "merged_at": null,
+      "merged_by": null,
+      "author": "andrzejSulkowski",
+      "url": "https://github.com/paritytech/polkadot-sdk/pull/14371",
+      "ready_for_review_at": null,
+      "reviews": [],
+      "comments": [
+        {
+          "commenter": "socket-security[bot]",
+          "commented_at": "2026-12-18T13:56:51Z"
+        }
+      ],
+      "time_to_first_review_hours": null,
+      "time_to_merge_hours": null
+    },
+    {
       "number": 14346,
       "title": "individuality: SDK file headers and Apache-2.0 license",
       "state": "OPEN",
