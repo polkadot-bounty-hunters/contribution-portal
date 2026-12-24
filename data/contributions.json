@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T09:24:28.816Z",
+  "generated_at": "2026-12-24T09:24:34.159Z",
   "since_date": "2022-07-01T00:00:00Z",
   "summary": {
     "total_contributors": 507,
     "total_commits": 1654,
-    "total_prs": 1874,
+    "total_prs": 1875,
     "total_merged_prs": 1053,
     "total_reviews": 2562
   },
@@ -65,10 +65,10 @@
         "github": "Szegoo",
         "cohort": "PBA 3 Berkeley 2023",
         "commits": 133,
-        "prs": 116,
+        "prs": 117,
         "merged_prs": 61,
         "reviews": 82,
-        "score": 1569
+        "score": 1574
       },
       {
         "name": "jsidorenko",
@@ -1672,10 +1672,10 @@
           "github": "Szegoo",
           "cohort": "PBA 3 Berkeley 2023",
           "commits": 133,
-          "prs": 116,
+          "prs": 117,
           "merged_prs": 61,
           "reviews": 82,
-          "score": 1569
+          "score": 1574
         },
         {
           "name": "pandres95",
@@ -127975,6 +127975,22 @@
                   }
                 ],
                 "prs": [
+                  {
+                    "number": 14405,
+                    "title": "Coretime assigner: don't merge separate assignments adjusted to the same `begin`",
+                    "state": "OPEN",
+                    "created_at": "2026-12-23T11:34:29Z",
+                    "closed_at": null,
+                    "merged_at": null,
+                    "merged_by": null,
+                    "author": "Szegoo",
+                    "url": "https://github.com/paritytech/polkadot-sdk/pull/14405",
+                    "ready_for_review_at": "2026-12-23T11:34:29Z",
+                    "reviews": [],
+                    "comments": [],
+                    "time_to_first_review_hours": null,
+                    "time_to_merge_hours": null
+                  },
                   {
                     "number": 13878,
                     "title": "pallet-bounties: fix `reclaim_bounty_funds` benchmark",
